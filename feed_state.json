@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "article_id": 3470780,
+      "author": "Sinisa Brkic (sb)",
+      "category": "Geopolitik",
+      "description": "Die Schweiz lockert ihre Beschränkungen für den Export von Kriegsmaterial und reagiert damit auf die veränderte sicherheitspolitische Lage in Europa. Die Entscheidung berührt das Spannungsverhältnis zwischen historischer Neutralität, wirtschaftlichen Interessen und militärischer Eigenständigkeit. Auch für Österreich stellt sich damit die Frage, wie traditionelle Neutralitätskonzepte unter den Bedingungen einer sich grundlegend wandelnden europäischen Sicherheitsordnung bestehen können.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/schweiz-die-neutralit-t-auf-dem-pr-fstand-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-11-29T20:24:00+00:00",
+      "title": "Schweiz: Die Neutralität auf dem Prüfstand | newsmedia.report",
+      "url": "https://www.newsmedia.report/3470780_schweiz-die-neutralitaet-auf-dem-pruefstand"
+    },
+    {
       "article_id": 3469988,
       "author": "Sinisa Brkic (sb)",
       "category": "",
@@ -978,17 +989,6 @@
       "published": "2026-10-30T06:35:00+00:00",
       "title": "Binance: Nordkorea nach Milliardenangriff unter Verdacht | newsmedia.report",
       "url": "https://www.newsmedia.report/3429995_binance-nordkorea-nach-milliardenangriff-unter-verdacht"
-    },
-    {
-      "article_id": 3429145,
-      "author": "Sinisa Brkic (sb)",
-      "category": "Finanzen",
-      "description": "Der Streit über strengere Kapitalvorschriften für die UBS gewinnt an Tragweite. Die Schweizer Regierung hat untersuchen lassen, welche rechtlichen und finanziellen Folgen eine Verlagerung des Bankhauptsitzes in die USA oder nach Großbritannien hätte. Die Ergebnisse zeigen erhebliche regulatorische Hürden und stellen infrage, ob sich die Großbank durch einen Standortwechsel tatsächlich wirtschaftlich entlasten könnte.",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/ubs-schweizer-regierung-analysiert-m-glichen-wegzug-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-10-29T14:01:00+00:00",
-      "title": "UBS: Schweizer Regierung analysiert möglichen Wegzug | newsmedia.report",
-      "url": "https://www.newsmedia.report/3429145_ubs-schweizer-regierung-analysiert-moeglichen-wegzug"
     }
   ],
   "version": 1
