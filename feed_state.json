@@ -1,6 +1,28 @@
 {
   "articles": [
     {
+      "article_id": 3469988,
+      "author": "Sinisa Brkic (sb)",
+      "category": "",
+      "description": "The collapse of United Fidelity Bank has brought renewed attention to the financial vulnerabilities of America's regional lenders. With $5.9 billion in assets and an estimated $1.83 billion cost to the federal deposit insurance fund, the failure follows more than three years of formal regulatory intervention. Its documented history raises important questions about risk management, capital adequacy and the effectiveness of banking supervision.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/america-s-biggest-bank-failure-since-2024-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-11-29T10:55:00+00:00",
+      "title": "America's Biggest Bank Failure Since 2024 | newsmedia.report",
+      "url": "https://www.newsmedia.report/3469988_america-s-biggest-bank-failure-since-2024"
+    },
+    {
+      "article_id": 3469919,
+      "author": "Sinisa Brkic (sb)",
+      "category": "Gesellschaft",
+      "description": "Wahrgenommene Widersprüche in religiösen Schriften, moralische Konflikte, wissenschaftliche Erkenntnisse und Zweifel am göttlichen Offenbarungsanspruch veranlassen Menschen dazu, ihre Zugehörigkeit zum Islam grundlegend zu hinterfragen. Wissenschaftliche Untersuchungen und persönliche Zeugnisse ehemaliger Muslime zeigen, dass die Abkehr mitunter gerade dort beginnt, wo sich Gläubige besonders intensiv mit ihrer Religion auseinandersetzen. In einzelnen Gesellschaften zeichnet sich zudem ein religiöser Wandel ab, dessen tatsächliche Dimension offizielle Statistiken nur eingeschränkt erfassen können.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/islam-warum-sich-muslime-vom-glauben-abwenden-newsmedia-high.png",
+      "language": "de-AT",
+      "published": "2026-11-29T09:23:00+00:00",
+      "title": "Islam: Warum sich viele Muslime vom Glauben abwenden | newsmedia.report",
+      "url": "https://www.newsmedia.report/3469919_islam-warum-sich-viele-muslime-vom-glauben-abwenden"
+    },
+    {
       "article_id": 3468831,
       "author": "Sinisa Brkic (sb)",
       "category": "",
@@ -967,28 +989,6 @@
       "published": "2026-10-29T14:01:00+00:00",
       "title": "UBS: Schweizer Regierung analysiert möglichen Wegzug | newsmedia.report",
       "url": "https://www.newsmedia.report/3429145_ubs-schweizer-regierung-analysiert-moeglichen-wegzug"
-    },
-    {
-      "article_id": 3429020,
-      "author": "Sinisa Brkic (sb)",
-      "category": "Finanzen",
-      "description": "Christine Lagarde verlässt die Spitze der Europäischen Zentralbank bereits am 7. Februar 2027 und damit fast neun Monate vor dem regulären Ende ihrer Amtszeit. Die Entscheidung fällt in eine Phase neuer Inflationsrisiken, angespannter Anleihemärkte und wachsender wirtschaftlicher Unsicherheit. Während die Gründe für ihren Rückzug offenbleiben, beginnt in Europa die Suche nach einer neuen Führung der wichtigsten geldpolitischen Institution des Euroraums.",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/ezb-lagarde-tritt-vorzeitig-zur-ck-high.png",
-      "language": "de-AT",
-      "published": "2026-10-29T11:48:00+00:00",
-      "title": "EZB: Lagarde tritt vorzeitig zurück | newsmedia.report",
-      "url": "https://www.newsmedia.report/3429020_ezb-lagarde-tritt-vorzeitig-zurueck"
-    },
-    {
-      "article_id": 3428999,
-      "author": "Sinisa Brkic (sb)",
-      "category": "",
-      "description": "At least 69 people have died after two high-speed passenger trains collided in central Spain. Investigators are examining why railway controllers authorized one train to continue despite an active stop signal and a stationary train farther ahead. Newly disclosed communications have raised serious questions about the decisions made inside the control center before one of Europe's deadliest railway disasters in more than a decade.",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/spain-train-crash-leaves-69-dead-high.png",
-      "language": "de-AT",
-      "published": "2026-10-29T11:33:00+00:00",
-      "title": "Spain: Train Crash Leaves 69 Dead | newsmedia.report",
-      "url": "https://www.newsmedia.report/3428999_spain-train-crash-leaves-69-dead"
     }
   ],
   "version": 1
