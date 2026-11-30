@@ -1,6 +1,50 @@
 {
   "articles": [
     {
+      "article_id": 3471269,
+      "author": "Sinisa Brkic (sb)",
+      "category": "",
+      "description": "Israel has authorized the initial deployment of a multinational military force in the Gaza Strip following mounting pressure from Washington. The Israeli government has limited the initial mission to the disarmament of Hamas, despite a considerably broader mandate established by the United Nations Security Council. The decision marks an important diplomatic development, but fundamental disagreements over Gaza’s security, reconstruction, and political future remain unresolved.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/israel-approves-international-military-force-for-gaza-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-11-30T10:44:00+00:00",
+      "title": "Israel Approves International Military Force for Gaza | newsmedia.report",
+      "url": "https://www.newsmedia.report/3471269_israel-approves-international-military-force-for-gaza"
+    },
+    {
+      "article_id": 3471013,
+      "author": "Sinisa Brkic (sb)",
+      "category": "Sicherheit",
+      "description": "Serbien befindet sich in einer der bedeutendsten innenpolitischen Umbruchphasen seit dem Sturz von Slobodan Milošević im Jahr 2000. Der Wahlsieg der Studentenliste hat die langjährige politische Vorherrschaft der Serbischen Fortschrittspartei beendet, nicht jedoch die tiefen gesellschaftlichen und institutionellen Konflikte des Landes. Zwischen demokratischem Aufbruch, fortbestehenden Machtstrukturen und strafrechtlicher Aufarbeitung stellt sich die Frage, wie groß die Gefahr einer gewaltsamen Eskalation tatsächlich ist.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/serbien-gefahr-eines-b-rgerkrieges-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-11-30T10:22:00+00:00",
+      "title": "Serbien: Gefahr eines Bürgerkrieges? | newsmedia.report",
+      "url": "https://www.newsmedia.report/3471013_serbien-gefahr-eines-buergerkrieges"
+    },
+    {
+      "article_id": 3471236,
+      "author": "Sinisa Brkic (sb)",
+      "category": "Justiz & Recht",
+      "description": "Der österreichische Kabarettist Günther Paal, bekannt unter seinem Künstlernamen „Gunkl“, muss spätestens am 28. Dezember 2026 seine dreijährige Freiheitsstrafe antreten. Hinter der rechtskräftigen Verurteilung stehen der sexuelle Missbrauch eines Kleinkindes, der Besitz und die Weitergabe von Missbrauchsmaterial sowie eine Erpressung, für die Paal insgesamt 159.000 Euro zahlte. Auch die Mutter und die Großmutter des betroffenen Kindes wurden zu unbedingten Freiheitsstrafen verurteilt. Ein Strafverfahren, dessen Tragweite weit über die Person eines prominenten Kabarettisten hinausreicht.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/der-fall-gunkl-missbrauch-schweigegeld-und-haft-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-11-30T06:07:00+00:00",
+      "title": "Der Fall Gunkl: Kindesmissbrauch, Schweigegeld und Haft | newsmedia.report",
+      "url": "https://www.newsmedia.report/3471236_der-fall-gunkl-kindesmissbrauch-schweigegeld-und-haft"
+    },
+    {
+      "article_id": 3471005,
+      "author": "Sinisa Brkic (sb)",
+      "category": "Politik",
+      "description": "Benjamin Netanjahu steht vor einer entscheidenden Phase seiner politischen Laufbahn. Um eine weitere Regierungsbeteiligung zu ermöglichen, bietet Israels langjähriger Ministerpräsident seinem Rivalen Gadi Eisenkot inzwischen sogar den Vortritt an der Regierungsspitze an. Doch die Gespräche über eine gemeinsame Regierung blieben ohne Einigung, während Eisenkot seine Bemühungen um eine eigenständige parlamentarische Mehrheit fortsetzt.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/netanjahu-vor-dem-machtverlust-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-11-30T05:03:00+00:00",
+      "title": "Netanjahu vor dem Machtverlust? | newsmedia.report",
+      "url": "https://www.newsmedia.report/3471005_netanjahu-vor-dem-machtverlust"
+    },
+    {
       "article_id": 3470780,
       "author": "Sinisa Brkic (sb)",
       "category": "Geopolitik",
@@ -945,50 +989,6 @@
       "published": "2026-10-31T06:07:00+00:00",
       "title": "EU ab 2029: Mehr Zugriff auf Konto- und Immobiliendaten | newsmedia.report",
       "url": "https://www.newsmedia.report/3431111_eu-ab-2029-mehr-zugriff-auf-konto-und-immobiliendaten"
-    },
-    {
-      "article_id": 3430131,
-      "author": "Sinisa Brkic (sb)",
-      "category": "",
-      "description": "France’s economy contracted by 0.1% in the third quarter of 2026, weighed down by falling exports, declining investment, and weaker industrial production. The latest figures highlight the economic challenges facing the eurozone’s second-largest economy as rising public debt and political uncertainty complicate efforts to restore fiscal stability.",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/france-s-economy-shrinks-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-10-30T08:50:00+00:00",
-      "title": "France’s Economy Shrinks | newsmedia.report",
-      "url": "https://www.newsmedia.report/3430131_france-s-economy-shrinks"
-    },
-    {
-      "article_id": 3430089,
-      "author": "Sinisa Brkic (sb)",
-      "category": "Technologie & KI",
-      "description": "Google hat mit Gemini 4 Carbon ein KI-Modell vorgestellt, das Sicherheitslücken in Software selbstständig erkennen, ihre Ausnutzbarkeit überprüfen und entsprechende Reparaturen entwickeln soll. In spezialisierten Sicherheitstests erreicht das System nach Herstellerangaben neue Spitzenwerte und übernimmt zugleich die Führung in einem unabhängigen KI-Leistungsindex. Die Entwicklung könnte die Cyberabwehr erheblich verändern, wirft aber auch neue Fragen über die Kontrolle zunehmend autonomer KI-Systeme auf.",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/google-neue-ki-erkennt-und-pr-ft-sicherheitsl-cken-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-10-30T08:06:00+00:00",
-      "title": "Google: Neue KI erkennt und prüft Sicherheitslücken | newsmedia.report",
-      "url": "https://www.newsmedia.report/3430089_google-neue-ki-erkennt-und-prueft-sicherheitsluecken"
-    },
-    {
-      "article_id": 3430016,
-      "author": "Sinisa Brkic (sb)",
-      "category": "Technologie & KI",
-      "description": "Nur wenige Tage nach dem Verkaufsstart seines ersten faltbaren iPhones muss Apple bereits auf Beschwerden über beschädigte Displays reagieren. Mehrere Käufer berichten von Rissen und Bildschirmausfällen, teilweise nach wenigen Stunden Nutzung. Der Konzern bestätigt Probleme bei einzelnen Geräten und bietet betroffenen Kunden Ersatz an. Die Ursache ist noch ungeklärt.",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/iphone-duo-apple-best-tigt-displayprobleme-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-10-30T07:01:00+00:00",
-      "title": "iPhone Duo: Apple bestätigt Displayprobleme | newsmedia.report",
-      "url": "https://www.newsmedia.report/3430016_iphone-duo-apple-bestaetigt-displayprobleme"
-    },
-    {
-      "article_id": 3429995,
-      "author": "Sinisa Brkic (sb)",
-      "category": "Sicherheit",
-      "description": "Der milliardenschwere Cyberangriff auf die Kryptobörse Binance nimmt eine neue sicherheitspolitische Dimension an. Das Unternehmen bestätigt einen Sicherheitsvorfall im Umfang von rund 6,3 Milliarden US-Dollar, während amerikanische Blockchain-Analysten eine nordkoreanische Hackergruppe für verantwortlich halten. Rund drei Milliarden Dollar an betroffenen Kryptowerten konnten nach Unternehmensangaben bereits eingefroren werden. Die tatsächliche Höhe des endgültigen Schadens und die Identität der Angreifer sind weiterhin Gegenstand der Ermittlungen.",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/binance-nordkorea-nach-milliardenangriff-unter-verdacht-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-10-30T06:35:00+00:00",
-      "title": "Binance: Nordkorea nach Milliardenangriff unter Verdacht | newsmedia.report",
-      "url": "https://www.newsmedia.report/3429995_binance-nordkorea-nach-milliardenangriff-unter-verdacht"
     }
   ],
   "version": 1
