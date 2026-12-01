@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "article_id": 3472805,
+      "author": "Sinisa Brkic (sb)",
+      "category": "Sicherheit",
+      "description": "Zwei geräumte Weihnachtsmärkte innerhalb eines Tages, eine Festnahme in Trier und ein verdächtiger Gegenstand im baden-württembergischen Bühl rücken die innere Sicherheit in Deutschland erneut in den Mittelpunkt. Obwohl die Behörden in beiden Fällen Entwarnung geben konnten, reichen die Ereignisse über den unmittelbaren Polizeieinsatz hinaus. Sie berühren eine grundlegende Frage: Wie lässt sich das öffentliche Leben wirksam schützen, ohne seinen offenen Charakter zu verlieren?",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/deutschland-weihnachten-unter-sicherheitsalarm-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-12-01T05:42:00+00:00",
+      "title": "Deutschland: Weihnachten unter Sicherheitsalarm | newsmedia.report",
+      "url": "https://www.newsmedia.report/3472805_deutschland-weihnachten-unter-sicherheitsalarm"
+    },
+    {
       "article_id": 3471269,
       "author": "Sinisa Brkic (sb)",
       "category": "",
@@ -978,17 +989,6 @@
       "published": "2026-10-31T10:10:00+00:00",
       "title": "SWIFT und Blockchain: Neuordnung des Zahlungsverkehrs | newsmedia.report",
       "url": "https://www.newsmedia.report/3431325_swift-und-blockchain-neuordnung-des-zahlungsverkehrs"
-    },
-    {
-      "article_id": 3431111,
-      "author": "Sinisa Brkic (sb)",
-      "category": "Justiz & Recht / Wirtschaft",
-      "description": "Rubrik: Justiz & Recht / Wirtschaft Format: Spezialbericht Autor: Sinisa Brkic (sb)",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/eu-ab-2029-mehr-zugriff-auf-konto-und-immobiliendaten-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-10-31T06:07:00+00:00",
-      "title": "EU ab 2029: Mehr Zugriff auf Konto- und Immobiliendaten | newsmedia.report",
-      "url": "https://www.newsmedia.report/3431111_eu-ab-2029-mehr-zugriff-auf-konto-und-immobiliendaten"
     }
   ],
   "version": 1
