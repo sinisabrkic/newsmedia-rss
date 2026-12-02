@@ -1,6 +1,28 @@
 {
   "articles": [
     {
+      "article_id": 3473126,
+      "author": "Sinisa Brkic (sb)",
+      "category": "Geopolitik",
+      "description": "Der deutsche Bundesaußenminister Johann Wadephul hält Frieden und Stabilität in Europa nur gegen Russland, nicht mit Russland für erreichbar. Seine Äußerung bei der Parlamentarischen Versammlung der NATO in Berlin hat in Moskau scharfe diplomatische und persönliche Reaktionen ausgelöst. Die Kontroverse offenbart, wie grundlegend sich das europäische Sicherheitsdenken verändert hat, und wirft die Frage auf, welche Perspektive für eine langfristig tragfähige Friedensordnung auf dem Kontinent noch besteht.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/wadephul-frieden-in-europa-nur-gegen-russland-m-glich-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-12-01T10:30:00+00:00",
+      "title": "Wadephul: Frieden in Europa nur gegen Russland möglich | newsmedia.report",
+      "url": "https://www.newsmedia.report/3473126_wadephul-frieden-in-europa-nur-gegen-russland-moeglich"
+    },
+    {
+      "article_id": 3472891,
+      "author": "Sinisa Brkic (sb)",
+      "category": "",
+      "description": "China is extending its export controls into an industry with the potential to transform the global economy. Beginning December 29, 2026, selected advanced robots, components, software, and related technologies will be subject to government licensing requirements. Beijing’s decision introduces a new dimension to the international technology rivalry and raises fundamental questions about industrial independence, economic security, and the distribution of technological power.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/china-the-new-power-of-robotics-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-12-01T07:15:00+00:00",
+      "title": "China: The New Power of Robotics | newsmedia.report",
+      "url": "https://www.newsmedia.report/3472891_china-the-new-power-of-robotics"
+    },
+    {
       "article_id": 3472805,
       "author": "Sinisa Brkic (sb)",
       "category": "Sicherheit",
@@ -967,28 +989,6 @@
       "published": "2026-11-01T11:30:00+00:00",
       "title": "Liechtenstein: Erbprinz stoppt Abtreibungsreform | newsmedia.report",
       "url": "https://www.newsmedia.report/3432510_liechtenstein-erbprinz-stoppt-abtreibungsreform"
-    },
-    {
-      "article_id": 3432489,
-      "author": "Sinisa Brkic (sb)",
-      "category": "Finanzen",
-      "description": "Elon Musk, Jeff Bezos, Mark Zuckerberg und andere Technologiemilliardäre verfügen über Vermögen, deren Größenordnung jede historische Vorstellung von privatem Reichtum sprengt. Doch hinter den astronomischen Zahlen stehen überwiegend Aktien, Unternehmensbewertungen und Erwartungen an eine Zukunft, die wirtschaftlich erst noch eingelöst werden muss. Die entscheidende Frage lautet deshalb nicht nur, wie reich diese Männer tatsächlich sind, sondern wie belastbar das Fundament ist, auf dem ihre Vermögen beruhen.",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/das-kartenhaus-der-papier-billionen-musk-und-co-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-11-01T10:30:00+00:00",
-      "title": "Das Kartenhaus der Papier-Billionen: Musk & Co. | newsmedia.report",
-      "url": "https://www.newsmedia.report/3432489_das-kartenhaus-der-papier-billionen-musk-co"
-    },
-    {
-      "article_id": 3431325,
-      "author": "Sinisa Brkic (sb)",
-      "category": "Finanzen",
-      "description": "Das internationale Bankensystem steht vor einem tiefgreifenden technologischen Wandel. SWIFT integriert die Blockchain in seine Finanzinfrastruktur und erprobt gemeinsam mit führenden Großbanken die grenzüberschreitende Übertragung tokenisierter Bankeinlagen. Erste Transaktionen sind bereits erfolgt, neue technische Verbindungen entstehen und die Voraussetzungen für einen rund um die Uhr verfügbaren Zahlungsverkehr werden geschaffen. Damit zeichnet sich eine Neuordnung des globalen Finanzsystems ab, deren Bedeutung weit über schnellere Überweisungen hinausreicht.",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/swift-und-blockchain-neuordnung-des-zahlungsverkehrs-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-10-31T10:10:00+00:00",
-      "title": "SWIFT und Blockchain: Neuordnung des Zahlungsverkehrs | newsmedia.report",
-      "url": "https://www.newsmedia.report/3431325_swift-und-blockchain-neuordnung-des-zahlungsverkehrs"
     }
   ],
   "version": 1
