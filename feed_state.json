@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "article_id": 3475892,
+      "author": "Sinisa Brkic (sb)",
+      "category": "Finanzen",
+      "description": "Wenn Regierungen Milliarden zur Stabilisierung angeschlagener Banken mobilisieren, geht es um weit mehr als den Fortbestand einzelner Kreditinstitute. Hinter solchen Interventionen steht ein fundamentales staatliches Eigeninteresse. Die Finanzierung öffentlicher Haushalte, die Funktionsfähigkeit der Wirtschaft und der politische Handlungsspielraum eines Staates sind eng mit der Stabilität seines Bankensystems verbunden.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/bankenrettung-bedeutet-der-staat-rettet-sich-selbst-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-12-03T04:25:00+00:00",
+      "title": "Bankenrettung bedeutet: Der Staat rettet sich selbst | newsmedia.report",
+      "url": "https://www.newsmedia.report/3475892_bankenrettung-bedeutet-der-staat-rettet-sich-selbst"
+    },
+    {
       "article_id": 3474728,
       "author": "Sinisa Brkic (sb)",
       "category": "Geopolitik",
@@ -978,17 +989,6 @@
       "published": "2026-11-02T20:55:00+00:00",
       "title": "Marvell’s $115 Billion AI Bet | newsmedia.report",
       "url": "https://www.newsmedia.report/3434546_marvell-s-115-billion-ai-bet"
-    },
-    {
-      "article_id": 3434291,
-      "author": "Sinisa Brkic (sb)",
-      "category": "Sicherheit",
-      "description": "Vier Tote, 23 Verletzte und eine Republik, deren Sicherheitsbehörden sich grundlegenden Fragen stellen mussten. Sechs Jahre nach dem islamistischen Terroranschlag vom 2. November 2020 sind wesentliche Teile der Tat strafrechtlich aufgearbeitet. Doch unabhängige Untersuchungen dokumentieren erhebliche Versäumnisse im Vorfeld: Warnhinweise wurden unzureichend bewertet, Informationen nicht rechtzeitig zusammengeführt und die Staatsanwaltschaft nicht eingebunden. Neue Einblicke in abgeschlossene Ermittlungen und höchstgerichtliche Entscheidungen zeigen, weshalb die Frage nach staatlicher Verantwortung weiterhin von Bedeutung ist.",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/wiener-terroranschlag-beh-rdenvers-umnisse-sechs-jahre-danach-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-11-02T18:19:00+00:00",
-      "title": "Wiener Terroranschlag: Behördenversäumnisse sechs Jahre danach | newsmedia.report",
-      "url": "https://www.newsmedia.report/3434291_wiener-terroranschlag-behoerdenversaeumnisse-sechs-jahre-danach"
     }
   ],
   "version": 1
