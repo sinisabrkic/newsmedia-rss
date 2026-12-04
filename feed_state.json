@@ -1,6 +1,50 @@
 {
   "articles": [
     {
+      "article_id": 3477777,
+      "author": "Sinisa Brkic (sb)",
+      "category": "Finanzen",
+      "description": "Was einst als revolutionärer Gegenentwurf zum traditionellen Finanzsystem begann, steht heute vor einer seiner schwersten Bewährungsproben. Bitcoin hat gegenüber seinem historischen Höchststand annähernd 60 Prozent an Wert verloren, milliardenschwere Kapitalabflüsse erschüttern den Markt, während neue technologische Sicherheitsfragen die Unsicherheit zusätzlich verschärfen. Hinter dem dramatischen Kursverfall zeichnet sich eine grundlegende Neubewertung jenes digitalen Vermögenswertes ab, dem seine Befürworter eine zentrale Rolle in der monetären Ordnung der Zukunft zugeschrieben haben. Das Jahr 2027 könnte darüber entscheiden, ob die gegenwärtige Krise als weitere historische Korrektur…",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/bitcoin-im-freien-fall-die-gro-e-vertrauenskrise-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-12-04T11:01:00+00:00",
+      "title": "Bitcoin im freien Fall: Die große Vertrauenskrise | newsmedia.report",
+      "url": "https://www.newsmedia.report/3477777_bitcoin-im-freien-fall-die-grosse-vertrauenskrise"
+    },
+    {
+      "article_id": 3477740,
+      "author": "Sinisa Brkic (sb)",
+      "category": "",
+      "description": "India’s central bank has intensified its fight against inflation with a substantially larger interest rate increase than economists had anticipated. The decision comes at a time of remarkable economic resilience, but it also exposes the growing tension between domestic expansion, persistent price pressures and an increasingly uncertain global financial environment. For India, the challenge is no longer simply sustaining growth, but ensuring that growth remains economically sustainable.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/india-surprises-markets-with-aggressive-rate-hike-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-12-04T09:11:00+00:00",
+      "title": "India Surprises Markets With Aggressive Rate Hike | newsmedia.report",
+      "url": "https://www.newsmedia.report/3477740_india-surprises-markets-with-aggressive-rate-hike"
+    },
+    {
+      "article_id": 3477610,
+      "author": "Sinisa Brkic (sb)",
+      "category": "Justiz & Recht",
+      "description": "Der Deutsche Bundestag hat 2024 die gesetzlichen Mindeststrafen für die Verbreitung, den Erwerb und den Besitz kinderpornographischer Inhalte gesenkt. Seit dem 28. Juni 2024 gelten die betroffenen Grundtatbestände nicht mehr als Verbrechen, sondern als Vergehen, während qualifizierte Tatbestände von der Herabstufung ausgenommen bleiben. Die unter der damaligen Bundesregierung aus SPD, Bündnis 90/Die Grünen und FDP beschlossene Reform erweitert die Möglichkeiten zur Verfahrenseinstellung und wirft grundlegende Fragen über die politische Verantwortung des Gesetzgebers, die Verhältnismäßigkeit der Strafverfolgung und den konsequenten Schutz der betroffenen Kinder auf.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/kinderpornographie-in-deutschland-vom-verbrechen-zum-vergehen-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-12-04T06:44:00+00:00",
+      "title": "Kinderpornographie: Deutschland stuft Verbrechen zu Vergehen herab | newsmedia.report",
+      "url": "https://www.newsmedia.report/3477610_kinderpornographie-deutschland-stuft-verbrechen-zu-vergehen-herab"
+    },
+    {
+      "article_id": 3477601,
+      "author": "Sinisa Brkic (sb)",
+      "category": "Gesellschaft",
+      "description": "Sexuelle Übergriffe, psychologische Manipulation und der Missbrauch geistlicher Autorität: Der dritte Jahresbericht der Päpstlichen Kommission für den Schutz von Minderjährigen legt schwerwiegende strukturelle Probleme innerhalb katholischer Ordensgemeinschaften offen. Im Mittelpunkt stehen erwachsene Ordensangehörige, deren religiöse Verpflichtungen und persönliche Abhängigkeiten von Vorgesetzten missbraucht werden können. Besonders brisant ist die Frage, inwieweit das kirchliche Recht überhaupt geeignet ist, solche Übergriffe wirksam zu verfolgen.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/vatikan-missbrauch-hinter-klostermauern-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-12-04T06:07:00+00:00",
+      "title": "Vatikan: Missbrauch hinter Klostermauern | newsmedia.report",
+      "url": "https://www.newsmedia.report/3477601_vatikan-missbrauch-hinter-klostermauern"
+    },
+    {
       "article_id": 3475892,
       "author": "Sinisa Brkic (sb)",
       "category": "Finanzen",
@@ -945,50 +989,6 @@
       "published": "2026-11-05T06:45:00+00:00",
       "title": "30 Billionen Euro fehlen: Europas Investitionskrise? | newsmedia.report",
       "url": "https://www.newsmedia.report/3437601_30-billionen-euro-fehlen-europas-investitionskrise"
-    },
-    {
-      "article_id": 3437566,
-      "author": "Sinisa Brkic (sb)",
-      "category": "Politik",
-      "description": "Donald Trump hat seine parlamentarischen Mehrheiten verloren, doch der politische Machtwechsel in Washington ist noch nicht vollzogen. Bis Anfang Januar kontrollieren die Republikaner weiterhin beide Kammern des US-Kongresses. In dieser Übergangsphase können Entscheidungen fallen, die weit über die Niederlage bei den Zwischenwahlen hinausreichen. Besonders die Besetzung der Bundesgerichte und die Finanzierung des Staates machen die verbleibenden Wochen zu einer politisch bedeutenden Phase seiner Präsidentschaft.",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/trumps-letzte-59-tage-mit-mehrheit-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-11-05T06:07:00+00:00",
-      "title": "Trumps letzte 59 Tage mit Mehrheit | newsmedia.report",
-      "url": "https://www.newsmedia.report/3437566_trumps-letzte-59-tage-mit-mehrheit"
-    },
-    {
-      "article_id": 3436300,
-      "author": "Sinisa Brkic (sb)",
-      "category": "",
-      "description": "What began in Shenzhen in 2016 as an ambitious robotics startup has developed into an internationally active technology company with a growing portfolio of intelligent machines. Pudu Robotics is advancing beyond conventional service robots into industrial automation, autonomous delivery, humanoid robotics, and emerging applications in security and infrastructure protection. As artificial intelligence increasingly enters the physical world, the company's development raises an important question for European businesses: where can robotics already deliver measurable value, and how will technology, economics, and regulation shape its future?",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/pudu-robotics-and-the-future-of-automation-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-11-04T07:08:00+00:00",
-      "title": "Pudu Robotics and the Future of Automation | newsmedia.report",
-      "url": "https://www.newsmedia.report/3436300_pudu-robotics-and-the-future-of-automation"
-    },
-    {
-      "article_id": 3434900,
-      "author": "Sinisa Brkic (sb)",
-      "category": "",
-      "description": "Beijing is tightening foreign currency reserve requirements as the yuan continues to strengthen against the US dollar. The central bank’s decision could lock up approximately $24 billion in foreign currency liquidity, signaling growing concern over the pace of appreciation and its consequences for Chinese exporters and international markets.",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/china-moves-to-slow-the-yuan-s-rise-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-11-03T06:51:00+00:00",
-      "title": "China Moves to Slow the Yuan’s Rise | newsmedia.report",
-      "url": "https://www.newsmedia.report/3434900_china-moves-to-slow-the-yuan-s-rise"
-    },
-    {
-      "article_id": 3434546,
-      "author": "Sinisa Brkic (sb)",
-      "category": "",
-      "description": "Marvell Technology has agreed to acquire optical technology specialist Lumentum in a $115 billion all-stock transaction, marking one of the largest corporate deals of 2026. The acquisition would bring advanced semiconductor design and optical communications technology under one roof, strengthening Marvell's position in the rapidly expanding artificial intelligence infrastructure market. Behind the extraordinary valuation lies a strategic calculation: the next phase of AI development may depend as much on moving data efficiently as on processing it.",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/marvell-s-115-billion-ai-bet-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-11-02T20:55:00+00:00",
-      "title": "Marvell’s $115 Billion AI Bet | newsmedia.report",
-      "url": "https://www.newsmedia.report/3434546_marvell-s-115-billion-ai-bet"
     }
   ],
   "version": 1
