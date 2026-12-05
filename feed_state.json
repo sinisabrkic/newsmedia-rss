@@ -1,6 +1,28 @@
 {
   "articles": [
     {
+      "article_id": 3478872,
+      "author": "Sinisa Brkic (sb)",
+      "category": "Geopolitik",
+      "description": "Mehr als vier Jahre nach der Sprengung der Nord-Stream-Pipelines entwickelt sich das Strafverfahren vor dem Hanseatischen Oberlandesgericht Hamburg zu einem juristisch und geopolitisch brisanten Verfahren. Russland kritisiert die verweigerte Beteiligung der Pipelinebetreiber und fordert eine umfassende Aufklärung der politischen Auftraggeber. Während die Bundesanwaltschaft davon ausgeht, dass die Sabotage mit Wissen und Billigung ukrainischer staatlicher Stellen erfolgte, werfen die bisherigen Gerichtsentscheidungen grundlegende Fragen zur strafrechtlichen Verantwortung, zur völkerrechtlichen Immunität und zu den Interessen der geschädigten Unternehmen auf.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/nord-stream-prozess-moskau-kritisiert-deutsche-justiz-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-12-05T08:50:00+00:00",
+      "title": "Nord-Stream-Prozess: Moskau kritisiert deutsche Justiz | newsmedia.report",
+      "url": "https://www.newsmedia.report/3478872_nord-stream-prozess-moskau-kritisiert-deutsche-justiz"
+    },
+    {
+      "article_id": 3478834,
+      "author": "Sinisa Brkic (sb)",
+      "category": "Politik",
+      "description": "Donald Trump holt seinen ehemaligen nationalen Sicherheitsberater Mike Waltz zurück ins Weiße Haus. Der bisherige US-Botschafter bei den Vereinten Nationen soll am 1. Januar 2027 das Amt des Pressesprechers übernehmen. Seine Ernennung rückt eine Sicherheitsaffäre erneut in den Mittelpunkt, bei der ein Journalist unbeabsichtigt Zugang zur internen Kommunikation der amerikanischen Regierung über einen bevorstehenden Militäreinsatz erhielt.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/nach-signal-aff-re-mike-waltz-wird-trumps-pressesprecher-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-12-05T07:38:00+00:00",
+      "title": "Nach Signal-Affäre: Mike Waltz wird Trumps Pressesprecher | newsmedia.report",
+      "url": "https://www.newsmedia.report/3478834_nach-signal-affaere-mike-waltz-wird-trumps-pressesprecher"
+    },
+    {
       "article_id": 3477777,
       "author": "Sinisa Brkic (sb)",
       "category": "Finanzen",
@@ -967,28 +989,6 @@
       "published": "2026-11-06T06:11:00+00:00",
       "title": "Das Ende der Einzelhandelskonzerne | newsmedia.report",
       "url": "https://www.newsmedia.report/3439019_das-ende-der-einzelhandelskonzerne"
-    },
-    {
-      "article_id": 3438449,
-      "author": "newsmedia.report Editorial Team",
-      "category": "",
-      "description": "Le groupe bancaire français Crédit Mutuel Arkéa a été victime d’une cyberattaque d’une ampleur exceptionnelle. Des pirates informatiques ont détourné près de 100 millions d’euros en exploitant la plateforme d’un prestataire externe. Si les avoirs des clients n’ont pas été affectés, l’incident soulève de sérieuses interrogations sur la sécurité des infrastructures financières et le contrôle des prestataires technologiques en Europe.",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/cr-dit-mutuel-ark-a-pr-s-de-100-millions-d-euros-d-tourn-s-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-11-05T16:40:00+00:00",
-      "title": "Crédit Mutuel Arkéa: près de 100 millions d’euros détournés | newsmedia.report",
-      "url": "https://www.newsmedia.report/3438449_credit-mutuel-arkea-pres-de-100-millions-d-euros-detournes"
-    },
-    {
-      "article_id": 3437601,
-      "author": "Sinisa Brkic (sb)",
-      "category": "Finanzen",
-      "description": "Eine Analyse der spanischen Großbank Santander warnt vor einer weltweiten Finanzierungslücke von rund 30 Billionen Euro bis 2030. Hinter dieser gewaltigen Summe steht eine Entwicklung, die Europas wirtschaftliche Zukunft zunehmend unter Druck setzt: Der Investitionsbedarf steigt, während Finanzierungskosten, Unsicherheit und strukturelle Schwächen die wirtschaftliche Erneuerung erschweren. Noch wächst die europäische Wirtschaft. Doch die Gefahr, dass ausbleibende Investitionen eine längerfristige Abwärtsspirale auslösen, ist längst mehr als eine theoretische Überlegung.",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/30-billionen-euro-fehlen-europas-investitionskrise-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-11-05T06:45:00+00:00",
-      "title": "30 Billionen Euro fehlen: Europas Investitionskrise? | newsmedia.report",
-      "url": "https://www.newsmedia.report/3437601_30-billionen-euro-fehlen-europas-investitionskrise"
     }
   ],
   "version": 1
