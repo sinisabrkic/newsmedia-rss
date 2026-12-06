@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "article_id": 3480075,
+      "author": "Sinisa Brkic (sb)",
+      "category": "Justiz & Recht",
+      "description": "Während im Gazastreifen die Überreste zerstörter Stadtviertel abgetragen werden, verzeichnet die Europäische Union einen erheblichen Anstieg ihrer Schrottmetallimporte aus Israel. Internationale Handelsstatistiken, journalistische Recherchen aus Italien und Erkenntnisse einer Menschenrechtsorganisation werfen die Frage auf, ob darunter auch Materialien aus zerstörtem palästinensischem Eigentum sein könnten. Eine direkte Verbindung ist bislang nicht nachgewiesen, doch die Vorgänge berühren fundamentale Fragen des Völkerrechts, der wirtschaftlichen Verantwortung Europas und der Sicherung möglicher Beweismittel.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/das-gesch-ft-mit-gazas-tr-mmern-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-12-06T16:16:00+00:00",
+      "title": "Das Geschäft mit Gazas Trümmern? Israels Schrottexporte | newsmedia.report",
+      "url": "https://www.newsmedia.report/3480075_das-geschaeft-mit-gazas-truemmern-israels-schrottexporte"
+    },
+    {
       "article_id": 3478872,
       "author": "Sinisa Brkic (sb)",
       "category": "Geopolitik",
@@ -978,17 +989,6 @@
       "published": "2026-11-06T09:40:00+00:00",
       "title": "KI-Ausverkauf: Weltbörsen unter Schock | newsmedia.report",
       "url": "https://www.newsmedia.report/3439262_ki-ausverkauf-weltboersen-unter-schock"
-    },
-    {
-      "article_id": 3439019,
-      "author": "Sinisa Brkic (sb)",
-      "category": "Handel & E-Commerce",
-      "description": "Sie kontrollieren große Teile des Marktes, bestimmen Einkaufsbedingungen und verfügen über eine wirtschaftliche Macht, die weit über den Verkauf von Waren hinausgeht. Doch hinter der Dominanz der großen Einzelhandelskonzerne offenbaren sich strukturelle Widersprüche, eine zunehmend komplexe Preispolitik und ein Geschäftsmodell, dessen wirtschaftliche Interessen nicht zwangsläufig mit jenen der Verbraucher übereinstimmen. Was über Jahrzehnte als Erfolgsgeschichte von Wachstum und Effizienz galt, wirft inzwischen eine grundsätzlichere Frage auf: Haben sich die Handelskonzerne so weit von ihren Kunden entfernt, dass ihre eigene Größe zum Problem geworden ist?",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/das-ende-der-einzelhandelskonzerne-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-11-06T06:11:00+00:00",
-      "title": "Das Ende der Einzelhandelskonzerne | newsmedia.report",
-      "url": "https://www.newsmedia.report/3439019_das-ende-der-einzelhandelskonzerne"
     }
   ],
   "version": 1
