@@ -1,6 +1,28 @@
 {
   "articles": [
     {
+      "article_id": 3481767,
+      "author": "Sinisa Brkic (sb)",
+      "category": "International",
+      "description": "Seit mehr als zwölf Jahren zählt das Verschwinden von Malaysia Airlines Flug MH370 mit 239 Menschen an Bord zu den größten ungelösten Rätseln der modernen Luftfahrt. Nun beginnt ein weiteres Kapitel der Suche im südlichen Indischen Ozean. Gesicherte Erkenntnisse, behördliche Versäumnisse, widersprüchliche Indizien und spektakuläre Verschwörungstheorien werfen bis heute die entscheidende Frage auf: Was geschah tatsächlich am 8. März 2014?",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/mh370-malaysia-nimmt-die-suche-wieder-auf-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-12-07T15:55:00+00:00",
+      "title": "MH370: Malaysia nimmt die Suche wieder auf | newsmedia.report",
+      "url": "https://www.newsmedia.report/3481767_mh370-malaysia-nimmt-die-suche-wieder-auf"
+    },
+    {
+      "article_id": 3481182,
+      "author": "Sinisa Brkic (sb)",
+      "category": "",
+      "description": "A new Nipah virus alert in India is drawing international attention. Yet the experience of the COVID-19 pandemic and the disclosure of Germany’s Robert Koch Institute crisis records have exposed serious weaknesses in the relationship between scientific authority, political power, and public communication. Citizens have every reason to scrutinize official statements, investigate evidence independently, and refuse to surrender their judgment to governments or individuals presented as unquestionable experts.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/nipah-virus-can-we-still-trust-the-experts-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-12-07T09:55:00+00:00",
+      "title": "Nipah Virus: Can We Still Trust the Experts? | newsmedia.report",
+      "url": "https://www.newsmedia.report/3481182_nipah-virus-can-we-still-trust-the-experts"
+    },
+    {
       "article_id": 3480979,
       "author": "Sinisa Brkic (sb)",
       "category": "Sicherheit",
@@ -967,28 +989,6 @@
       "published": "2026-11-07T11:04:00+00:00",
       "title": "Trump Targets Israel’s $4 Billion Aid | newsmedia.report",
       "url": "https://www.newsmedia.report/3440503_trump-targets-israel-s-4-billion-aid"
-    },
-    {
-      "article_id": 3440353,
-      "author": "Sinisa Brkic (sb)",
-      "category": "Gesellschaft",
-      "description": "Sexueller Kindesmissbrauch innerhalb religiöser Institutionen ist keineswegs ausschließlich ein Problem der katholischen Kirche. Rechtskräftige Urteile aus Österreich, Deutschland und Großbritannien belegen schwere Übergriffe auch in muslimischen Internaten, Moscheen und islamischen Unterrichtseinrichtungen. Eine britische Untersuchungskommission hat darüber hinaus gravierende Schwächen beim Kinderschutz und bei der Erfassung von Missbrauchsvorwürfen dokumentiert. Während die katholische Kirche seit Jahrzehnten im Zentrum öffentlicher Aufarbeitung steht, ist die Datenlage über vergleichbare Verbrechen in islamischen Einrichtungen Europas weiterhin lückenhaft.",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/kindesmissbrauch-in-islamischen-einrichtungen-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-11-07T08:09:00+00:00",
-      "title": "Kindesmissbrauch in islamischen Einrichtungen | newsmedia.report",
-      "url": "https://www.newsmedia.report/3440353_kindesmissbrauch-in-islamischen-einrichtungen"
-    },
-    {
-      "article_id": 3440163,
-      "author": "Sinisa Brkic (sb)",
-      "category": "International",
-      "description": "The collapse of one of Paraguay's largest digital banks has triggered a political crisis threatening the presidency of Santiago Peña. Nearly three million customers have been affected by restrictions on access to their accounts, while approximately $850 million in public funds has come under scrutiny. Peña has submitted his resignation, but Congress is pursuing impeachment proceedings as criminal investigations raise questions about financial oversight, political connections and the management of public money.",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/bank-collapse-rocks-paraguay-s-presidency-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-11-06T23:10:00+00:00",
-      "title": "Bank Collapse Rocks Paraguay’s Presidency | newsmedia.report",
-      "url": "https://www.newsmedia.report/3440163_bank-collapse-rocks-paraguay-s-presidency"
     }
   ],
   "version": 1
