@@ -1,6 +1,28 @@
 {
   "articles": [
     {
+      "article_id": 3480979,
+      "author": "Sinisa Brkic (sb)",
+      "category": "Sicherheit",
+      "description": "Das amerikanische Militär führt den Verlust eines eigenen Kampfjets nahe der Straße von Hormus nach vorläufigen Untersuchungsergebnissen auf eine fehlerhafte Zielerfassung durch ein anderes US-Militärflugzeug zurück. Der Pilot der F-16 überlebte. Der Vorfall offenbart die Risiken militärischer Fehlentscheidungen in einem strategisch hochsensiblen Einsatzgebiet und wirft Fragen zur operativen Sicherheit der amerikanischen Streitkräfte auf.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/hormus-us-kampfjet-offenbar-von-us-milit-r-abgeschossen-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-12-07T07:08:00+00:00",
+      "title": "Hormus: US-Kampfjet offenbar von US-Militär abgeschossen | newsmedia.report",
+      "url": "https://www.newsmedia.report/3480979_hormus-us-kampfjet-offenbar-von-us-militaer-abgeschossen"
+    },
+    {
+      "article_id": 3480906,
+      "author": "Sinisa Brkic (sb)",
+      "category": "Technologie & KI",
+      "description": "Bitcoin erlebt einen dramatischen Kursverfall, während führende KI-Unternehmen erstmals gemeinsam über neu entdeckte Schwächen in den mathematischen Grundlagen bestehender kryptografischer Verfahren informieren. Ob diese Erkenntnisse unmittelbar auf Bitcoin übertragbar sind, ist bislang nicht bekannt. Dennoch gerät eine der zentralen Gewissheiten des digitalen Finanzzeitalters unter Druck: die Vorstellung, dass mathematisch abgesichertes Vermögen auf absehbare Zeit unangreifbar bleibt. Ausgerechnet die künstliche Intelligenz könnte diese Sicherheitsannahme grundlegend verändern.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/wenn-ki-den-bitcoin-knackt-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-12-07T05:36:00+00:00",
+      "title": "Wenn KI den Bitcoin knackt | newsmedia.report",
+      "url": "https://www.newsmedia.report/3480906_wenn-ki-den-bitcoin-knackt"
+    },
+    {
       "article_id": 3480075,
       "author": "Sinisa Brkic (sb)",
       "category": "Justiz & Recht",
@@ -967,28 +989,6 @@
       "published": "2026-11-06T23:10:00+00:00",
       "title": "Bank Collapse Rocks Paraguay’s Presidency | newsmedia.report",
       "url": "https://www.newsmedia.report/3440163_bank-collapse-rocks-paraguay-s-presidency"
-    },
-    {
-      "article_id": 3439397,
-      "author": "Sinisa Brkic (sb)",
-      "category": "Justiz & Recht",
-      "description": "Luxusfahrzeuge sollen über Unternehmen in mehreren EU-Staaten gehandelt worden sein, wobei Umsatzsteuer kassiert, aber nicht ordnungsgemäß an die Finanzbehörden abgeführt worden sein soll. Was wie gewöhnlicher internationaler Autohandel aussah, könnte Teil eines ausgeklügelten Betrugssystems gewesen sein. Nach jahrelangen mutmaßlichen Manipulationen schlugen Ermittler in fünf Ländern gleichzeitig zu. 13 Festnahmen und ein geschätzter Steuerschaden von rund 100 Millionen Euro zeigen die Dimension des Falls.",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/100-millionen-euro-luxusautos-steuerbetrug-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-11-06T11:55:00+00:00",
-      "title": "100 Millionen Euro, Luxusautos, Steuerbetrug | newsmedia.report",
-      "url": "https://www.newsmedia.report/3439397_100-millionen-euro-luxusautos-steuerbetrug"
-    },
-    {
-      "article_id": 3439262,
-      "author": "Sinisa Brkic (sb)",
-      "category": "Finanzen",
-      "description": "Ein dramatischer Kurssturz an der Wall Street erschüttert die internationalen Finanzmärkte. Der Nasdaq verliert 5,52 Prozent, amerikanische Halbleiterwerte brechen um mehr als zwölf Prozent ein. Die Verkaufswelle erfasst inzwischen auch Asien und verschärft die Zweifel an den enormen Investitionen in künstliche Intelligenz. Was bislang als nahezu unerschöpflicher Wachstumsmotor galt, wird an den Börsen zunehmend kritisch hinterfragt.",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/ki-ausverkauf-weltb-rsen-unter-schock-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-11-06T09:40:00+00:00",
-      "title": "KI-Ausverkauf: Weltbörsen unter Schock | newsmedia.report",
-      "url": "https://www.newsmedia.report/3439262_ki-ausverkauf-weltboersen-unter-schock"
     }
   ],
   "version": 1
