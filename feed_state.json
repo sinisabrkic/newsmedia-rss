@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "article_id": 3482643,
+      "author": "Sinisa Brkic (sb)",
+      "category": "",
+      "description": "A political confrontation over federal spending in Washington could have profound consequences for European security. The Pentagon has reportedly prepared contingency measures that include withdrawing American troops from Europe and suspending military support for Ukraine. The proposal exposes the extent to which European security remains vulnerable to domestic political decisions in the United States.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/pentagon-weighs-us-troop-withdrawal-from-europe-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-12-08T07:45:00+00:00",
+      "title": "Pentagon Weighs US Troop Withdrawal From Europe | newsmedia.report",
+      "url": "https://www.newsmedia.report/3482643_pentagon-weighs-us-troop-withdrawal-from-europe"
+    },
+    {
       "article_id": 3481767,
       "author": "Sinisa Brkic (sb)",
       "category": "International",
@@ -978,17 +989,6 @@
       "published": "2026-11-08T07:14:00+00:00",
       "title": "Papst Leo XIV.: Der Missbrauchsskandal seiner Bischofszeit | newsmedia.report",
       "url": "https://www.newsmedia.report/3440980_papst-leo-xiv-der-missbrauchsskandal-seiner-bischofszeit"
-    },
-    {
-      "article_id": 3440503,
-      "author": "Sinisa Brkic (sb)",
-      "category": "",
-      "description": "President Donald Trump wants to end nearly $4 billion in annual US military assistance to Israel beginning in 2027, while allowing American weapons sales to continue. The announcement could fundamentally reshape one of Washington's most consequential security partnerships. Trump claims he reached an agreement with Israeli Prime Minister Benjamin Netanyahu months ago, but an existing $38 billion aid arrangement runs through 2028, raising serious questions about whether the proposed change can be implemented ahead of schedule.",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/trump-targets-israel-s-4-billion-aid-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-11-07T11:04:00+00:00",
-      "title": "Trump Targets Israel’s $4 Billion Aid | newsmedia.report",
-      "url": "https://www.newsmedia.report/3440503_trump-targets-israel-s-4-billion-aid"
     }
   ],
   "version": 1
