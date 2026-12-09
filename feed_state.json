@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "article_id": 3484092,
+      "author": "Sinisa Brkic (sb)",
+      "category": "Politik",
+      "description": "Mit der Wahl von Ulrich Siegmund zum Ministerpräsidenten von Sachsen-Anhalt erlebt Deutschland einen historischen Machtwechsel. Während Bundeskanzler Friedrich Merz mit Rücktrittsforderungen und wachsenden Fragen nach seiner politischen Mitverantwortung konfrontiert wird, kündigt der neue Regierungschef einen grundlegenden Kurswechsel an. Seine Vorstellungen zur Russlandpolitik, zur Energieversorgung, zur Migration und zur wirtschaftlichen Entwicklung reichen weit über die Grenzen Sachsen-Anhalts hinaus.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/sachsen-anhalt-siegmund-gewinnt-merz-unter-rechtfertigungsdruck-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-12-09T10:01:00+00:00",
+      "title": "Sachsen-Anhalt: Siegmund gewinnt, Merz unter Rechtfertigungsdruck | newsmedia.report",
+      "url": "https://www.newsmedia.report/3484092_sachsen-anhalt-siegmund-gewinnt-merz-unter-rechtfertigungsdruck"
+    },
+    {
       "article_id": 3482643,
       "author": "Sinisa Brkic (sb)",
       "category": "",
@@ -978,17 +989,6 @@
       "published": "2026-11-08T09:11:00+00:00",
       "title": "Jüdische Einrichtungen: Kindesmissbrauch und Vertuschung | newsmedia.report",
       "url": "https://www.newsmedia.report/3441235_juedische-einrichtungen-kindesmissbrauch-und-vertuschung"
-    },
-    {
-      "article_id": 3440980,
-      "author": "Sinisa Brkic (sb)",
-      "category": "Justiz & Recht",
-      "description": "Drei Frauen erheben schwere Missbrauchsvorwürfe gegen katholische Priester. Ein Bischof verspricht Aufklärung, doch Jahre später steht seine damalige Amtsführung selbst im Zentrum der Kritik. Dieser Bischof ist heute Papst Leo XIV. Während seine Rückkehr nach Peru bevorsteht, sorgen neue Dokumentationen über sexuellen Missbrauch, eine umstrittene Entscheidung aus dem Jahr 2025 und Forderungen nach unabhängigen Untersuchungen für erheblichen Druck auf den Vatikan. Der Fall offenbart ein grundlegendes Problem kirchlicher Macht: Wer überprüft die Verantwortlichen, wenn die Institution über ihre eigenen Versäumnisse entscheiden soll?",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/papst-leo-xiv-der-missbrauchsskandal-seiner-bischofszeit-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-11-08T07:14:00+00:00",
-      "title": "Papst Leo XIV.: Der Missbrauchsskandal seiner Bischofszeit | newsmedia.report",
-      "url": "https://www.newsmedia.report/3440980_papst-leo-xiv-der-missbrauchsskandal-seiner-bischofszeit"
     }
   ],
   "version": 1
