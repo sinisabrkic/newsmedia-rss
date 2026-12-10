@@ -1,6 +1,28 @@
 {
   "articles": [
     {
+      "article_id": 3485216,
+      "author": "Sinisa Brkic (sb)",
+      "category": "Wirtschaft",
+      "description": "Österreich steht vor einer grundlegenden Neuausrichtung seiner industriellen Klimapolitik. Die Bundesregierung will das seit 2011 bestehende Verbot der geologischen Speicherung von Kohlendioxid aufheben und damit die Voraussetzungen für einen neuen Wirtschaftszweig schaffen. Hinter dem Vorhaben stehen weitreichende Fragen zur Zukunft des Industriestandortes, zur wirtschaftlichen Nutzung geologischer Ressourcen und zur Entstehung eines europäischen Marktes für industrielles Kohlenstoffmanagement.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/sterreich-will-co-unter-der-erde-speichern-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-12-10T04:33:00+00:00",
+      "title": "Österreich will CO₂ unter der Erde speichern | newsmedia.report",
+      "url": "https://www.newsmedia.report/3485216_oesterreich-will-co2-unter-der-erde-speichern"
+    },
+    {
+      "article_id": 3485066,
+      "author": "Sinisa Brkic (sb)",
+      "category": "Finanzen",
+      "description": "Die amerikanische Zentralbank erhöht den Leitzins und signalisiert weitere geldpolitische Verschärfungen für das kommende Jahr. Die Entscheidung trifft auf eine Weltwirtschaft, die hohe Schuldenlasten trägt, vor einem enormen Investitionsbedarf steht und auf günstigere Finanzierungsbedingungen gehofft hatte. Was in Washington der Bekämpfung der Inflation dient, könnte andernorts den wirtschaftlichen und politischen Handlungsspielraum erheblich einschränken.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/fed-erh-ht-zinsen-der-welt-droht-ein-teures-2027-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-12-09T22:45:00+00:00",
+      "title": "Fed erhöht Zinsen: Der Welt droht ein teures 2027 | newsmedia.report",
+      "url": "https://www.newsmedia.report/3485066_fed-erhoeht-zinsen-der-welt-droht-ein-teures-2027"
+    },
+    {
       "article_id": 3484092,
       "author": "Sinisa Brkic (sb)",
       "category": "Politik",
@@ -967,28 +989,6 @@
       "published": "2026-11-08T15:40:00+00:00",
       "title": "Dalai Lama: Zweifel an einer moralischen Instanz | newsmedia.report",
       "url": "https://www.newsmedia.report/3441619_dalai-lama-zweifel-an-einer-moralischen-instanz"
-    },
-    {
-      "article_id": 3441559,
-      "author": "Sinisa Brkic (sb)",
-      "category": "",
-      "description": "The U.S. armed forces remain the world's most formidable military establishment. Yet the prolonged confrontation with Iran is exposing vulnerabilities that American military superiority can no longer conceal. Depleted missile inventories, overstretched naval forces, industrial production bottlenecks, and the redeployment of critical assets from the Pacific reveal an increasingly consequential gap between Washington's global military commitments and its capacity to sustain them.",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/u-s-military-supremacy-under-strain-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-11-08T14:23:00+00:00",
-      "title": "U.S. Military Supremacy Under Strain | newsmedia.report",
-      "url": "https://www.newsmedia.report/3441559_u-s-military-supremacy-under-strain"
-    },
-    {
-      "article_id": 3441235,
-      "author": "Sinisa Brkic (sb)",
-      "category": "Gesellschaft",
-      "description": "Rechtskräftige Verurteilungen und dokumentierte Strafverfahren aus Australien, Großbritannien und den Vereinigten Staaten belegen schwere sexuelle Übergriffe auf Minderjährige in jüdischen Einrichtungen und ihrem religiösen Umfeld. Eine staatliche Untersuchung in Australien stellte darüber hinaus fest, dass Verantwortliche Missbrauchsvorwürfe ignorierten, Täter nicht ausreichend kontrollierten und Betroffene zum Schweigen zu bringen versuchten. Neue Gerichtsentscheidungen aus dem Jahr 2026 zeigen, dass die strafrechtliche Aufarbeitung bis heute andauert. Während einzelne Verbrechen und institutionelle Versäumnisse umfassend dokumentiert sind, bleibt das tatsächliche Ausmaß sexueller…",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/j-dische-einrichtungen-kindesmissbrauch-und-vertuschung-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-11-08T09:11:00+00:00",
-      "title": "Jüdische Einrichtungen: Kindesmissbrauch und Vertuschung | newsmedia.report",
-      "url": "https://www.newsmedia.report/3441235_juedische-einrichtungen-kindesmissbrauch-und-vertuschung"
     }
   ],
   "version": 1
