@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "article_id": 3489042,
+      "author": "Sinisa Brkic (sb)",
+      "category": "Sicherheit",
+      "description": "Österreich baut seine militärische Präsenz in Bosnien und Herzegowina deutlich aus und übernimmt erneut die Führung einer der bedeutendsten europäischen Stabilisierungsmissionen am Westbalkan. Ab dem 22. Jänner 2027 wird Generalmajor Christian Riener die multinationale Truppe EUFOR ALTHEA mit rund 1.200 Soldaten aus 24 Nationen kommandieren. Gleichzeitig verstärkt das Bundesheer sein Kontingent um rund 43 Prozent und entsendet fünf Militärhubschrauber.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/sterreich-bernimmt-das-kommando-in-bosnien-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-12-13T09:20:00+00:00",
+      "title": "Österreich übernimmt das Kommando in Bosnien | newsmedia.report",
+      "url": "https://www.newsmedia.report/3489042_oesterreich-uebernimmt-das-kommando-in-bosnien"
+    },
+    {
       "article_id": 3487972,
       "author": "Sinisa Brkic (sb)",
       "category": "Sicherheit",
@@ -978,17 +989,6 @@
       "published": "2026-11-11T11:56:00+00:00",
       "title": "Selenskyj: Schauspielerei, Vermögen und westliche Milliarden | newsmedia.report",
       "url": "https://www.newsmedia.report/3445242_selenskyj-schauspielerei-vermoegen-und-westliche-milliarden"
-    },
-    {
-      "article_id": 3445184,
-      "author": "Sinisa Brkic (sb)",
-      "category": "Gesundheit",
-      "description": "Der Wunsch nach einem eigenen Kind endet nicht mit dem 40. Geburtstag. Selbst wenn die natürliche Fruchtbarkeit nachlässt oder bisherige Versuche erfolglos geblieben sind, eröffnet die moderne Reproduktionsmedizin unter bestimmten Voraussetzungen weitere Möglichkeiten. Künstliche Befruchtung, Eizellspenden und früher eingefrorene Eizellen können auch in späteren Lebensjahren eine Schwangerschaft ermöglichen. Welche Chancen Frauen ab 40, 45 oder darüber hinaus tatsächlich haben, wo medizinische und rechtliche Grenzen liegen und was die Erfahrungen prominenter Mütter zeigen, beleuchtet dieser Spezialbericht.",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/kinderwunsch-ab-40-plus-was-heute-m-glich-ist-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-11-11T10:41:00+00:00",
-      "title": "Kinderwunsch ab 40 plus: Was heute möglich ist | newsmedia.report",
-      "url": "https://www.newsmedia.report/3445184_kinderwunsch-ab-40-plus-was-heute-moeglich-ist"
     }
   ],
   "version": 1
