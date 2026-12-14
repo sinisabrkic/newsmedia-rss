@@ -1,6 +1,28 @@
 {
   "articles": [
     {
+      "article_id": 3490775,
+      "author": "Sinisa Brkic (sb)",
+      "category": "Wirtschaft",
+      "description": "Fast zehn Jahre lang war Mario Supper als Lkw-Fahrer auf Baustellen unterwegs. Heute entwickelt der Grazer Software für jene Branche, deren Herausforderungen er aus eigener Erfahrung kennt. Mit seiner Plattform KapaMatch will der steirische Einzelunternehmer ein Problem lösen, das Bauunternehmen und Frächter gleichermaßen beschäftigt.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/vom-lkw-fahrer-zum-softwareentwickler-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-12-14T13:55:00+00:00",
+      "title": "Vom Lkw-Fahrer zum Softwareentwickler | newsmedia.report",
+      "url": "https://www.newsmedia.report/3490775_vom-lkw-fahrer-zum-softwareentwickler"
+    },
+    {
+      "article_id": 3490246,
+      "author": "Sinisa Brkic (sb)",
+      "category": "",
+      "description": "The United States is preparing for the possibility of simultaneous conflicts involving several of the world's most powerful nations. As Washington reassesses its military commitments, expands its industrial ambitions and introduces automatic registration for a potential military draft, a much older strategic debate is returning to the center of American politics. An examination of 76 years of government documents, intelligence assessments and influential think tank research reveals how extensively America has contemplated the possibility of another world war.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/is-america-preparing-for-world-war-iii-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-12-14T07:01:00+00:00",
+      "title": "Is America Preparing for World War III? | newsmedia.report",
+      "url": "https://www.newsmedia.report/3490246_is-america-preparing-for-world-war-iii"
+    },
+    {
       "article_id": 3489042,
       "author": "Sinisa Brkic (sb)",
       "category": "Sicherheit",
@@ -967,28 +989,6 @@
       "published": "2026-11-11T21:55:00+00:00",
       "title": "Trump Faces New Assassination Threats | newsmedia.report",
       "url": "https://www.newsmedia.report/3446034_trump-faces-new-assassination-threats"
-    },
-    {
-      "article_id": 3445582,
-      "author": "Sinisa Brkic (sb)",
-      "category": "",
-      "description": "Indian authorities ordered internet providers to block 129 gambling websites based on forged court documents. An exclusive Reuters investigation revealed that the documents falsely claimed to originate from two of India's high courts, prompting a criminal investigation. The findings raise serious questions about how fraudulent judicial instructions could trigger official government action without their authenticity being established.",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/india-targets-129-sites-with-fake-court-orders-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-11-11T15:42:00+00:00",
-      "title": "India Targets 129 Sites With Fake Court Orders | newsmedia.report",
-      "url": "https://www.newsmedia.report/3445582_india-targets-129-sites-with-fake-court-orders"
-    },
-    {
-      "article_id": 3445242,
-      "author": "Sinisa Brkic (sb)",
-      "category": "Geopolitik",
-      "description": "Wolodymyr Selenskyj wurde als Schauspieler bekannt, als Medienunternehmer vermögend und als Präsident zum internationalen Gesicht des ukrainischen Widerstands gegen Russland. Doch hinter seinem Aufstieg stehen Offshore-Gesellschaften, Immobilien, Verbindungen zu Oligarchen und ein Netzwerk langjähriger Geschäftspartner, dessen Mitglieder teilweise in höchste Staatsämter gelangten. Inzwischen reichen Korruptionsermittlungen tief in dieses Umfeld, während eine frühere Pressesprecherin schwere Anschuldigungen gegen den Präsidenten erhebt und selbst unter Hochverratsverdacht steht. Die dokumentierten Vorgänge werfen eine grundsätzliche Frage auf: Wie transparent ist die politische und…",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/selenskyj-schauspielerei-millionenverm-gen-und-westliche-milliarden-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-11-11T11:56:00+00:00",
-      "title": "Selenskyj: Schauspielerei, Vermögen und westliche Milliarden | newsmedia.report",
-      "url": "https://www.newsmedia.report/3445242_selenskyj-schauspielerei-vermoegen-und-westliche-milliarden"
     }
   ],
   "version": 1
