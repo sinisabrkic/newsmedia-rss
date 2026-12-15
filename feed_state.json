@@ -1,6 +1,28 @@
 {
   "articles": [
     {
+      "article_id": 3491827,
+      "author": "newsmedia.report Editorial Team",
+      "category": "",
+      "description": "Eine Lieferantin sollte dem Bund im Frühjahr 2020 je zehn Millionen FFP2- und OP-Masken liefern. Keine davon kam beim Bund an. Warum das Oberlandesgericht Köln der Unternehmerin dennoch den Kaufpreis zusprach, führt mitten in den milliardenschweren Streit über die Maskenbeschaffung unter dem damaligen Gesundheitsminister Jens Spahn.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/60-millionen-euro-f-r-nie-gelieferte-masken-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-12-15T08:49:00+00:00",
+      "title": "60 Millionen Euro für nie gelieferte Masken? | newsmedia.report",
+      "url": "https://www.newsmedia.report/3491827_60-millionen-euro-fuer-nie-gelieferte-masken"
+    },
+    {
+      "article_id": 3491757,
+      "author": "Sinisa Brkic (sb)",
+      "category": "Finanzen",
+      "description": "In Frankfurt am Main bereitet sich eine europäische Behörde darauf vor, ab 2028 ausgewählte Finanzunternehmen unmittelbar zu beaufsichtigen. Ihre Befugnisse reichen von unangekündigten Kontrollen über den Zugang zu internen Datenbanken bis zur Überprüfung algorithmischer Entscheidungsprozesse. Mit der europäischen Geldwäschebehörde AMLA verlagert sich ein bedeutender Teil der Finanzaufsicht auf die europäische Ebene. Welche Konsequenzen könnte diese Entwicklung für Banken, Unternehmen und Millionen von Kunden haben?",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/europas-neue-finanzkontrolle-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-12-15T07:01:00+00:00",
+      "title": "AMLA: Europas neue Finanzkontrolle | newsmedia.report",
+      "url": "https://www.newsmedia.report/3491757_amla-europas-neue-finanzkontrolle"
+    },
+    {
       "article_id": 3490775,
       "author": "Sinisa Brkic (sb)",
       "category": "Wirtschaft",
@@ -967,28 +989,6 @@
       "published": "2026-11-12T09:50:00+00:00",
       "title": "Jared Kushner: Empire of Influence and Shadow Power | newsmedia.report",
       "url": "https://www.newsmedia.report/3446446_jared-kushner-empire-of-influence-and-shadow-power"
-    },
-    {
-      "article_id": 3446285,
-      "author": "Sinisa Brkic (sb)",
-      "category": "Politik",
-      "description": "Der linkspopulistische Demokrat Abdul El-Sayed hat bei den US-Zwischenwahlen den Senatssitz in Michigan gewonnen und damit amerikanische Geschichte geschrieben. Der 42-jährige Sohn ägyptischer Einwanderer wird als erster Muslim dem US-Senat angehören. Nach einem erbitterten Wahlkampf, in dem seine Religion und Herkunft wiederholt zum Angriffspunkt wurden, rechnete er mit Präsident Donald Trump und Vizepräsident JD Vance ab. Besonders seine spöttische Botschaft „JD, Habibi!“ sorgt international für Aufmerksamkeit.",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/erster-muslimischer-us-senator-verspottet-trump-und-vance-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-11-12T06:14:00+00:00",
-      "title": "Erster muslimischer US-Senator verspottet Trump und Vance | newsmedia.report",
-      "url": "https://www.newsmedia.report/3446285_erster-muslimischer-us-senator-verspottet-trump-und-vance"
-    },
-    {
-      "article_id": 3446034,
-      "author": "Sinisa Brkic (sb)",
-      "category": "",
-      "description": "Donald Trump has survived assassination attempts, faced armed suspects, and become the target of alleged foreign-backed plots. Now, new arrests near the White House and criminal investigations across the United States are raising further concerns about the president's safety. A closer examination of the attacks, the perpetrators, and the intelligence warnings reveals a persistent security challenge, even as evidence of an imminent new attack remains absent.",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/trump-faces-new-assassination-threats-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-11-11T21:55:00+00:00",
-      "title": "Trump Faces New Assassination Threats | newsmedia.report",
-      "url": "https://www.newsmedia.report/3446034_trump-faces-new-assassination-threats"
     }
   ],
   "version": 1
