@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "article_id": 3493377,
+      "author": "Sinisa Brkic (sb)",
+      "category": "Geopolitik",
+      "description": "Der ukrainische Präsident Wolodymyr Selenskyj hat seine Bereitschaft erklärt, das Präsidentenamt niederzulegen und auf eine erneute Kandidatur zu verzichten, sofern dadurch der Krieg mit Russland beendet werden kann und die Ukraine belastbare Sicherheitsgarantien erhält. Während US-Präsident Donald Trump einen solchen Schritt begrüßt und Bundeskanzler Friedrich Merz Selenskyjs Angebot ausdrücklich würdigt, bestehen zwischen Moskau, Washington und Brüssel weiterhin erhebliche Differenzen über die Voraussetzungen eines Friedensschlusses. Besondere Bedeutung kommt nun der Reaktion der Europäischen Union zu.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/selenskyj-bietet-r-cktritt-f-r-kriegsende-an-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-12-16T10:30:00+00:00",
+      "title": "Selenskyj bietet Rücktritt für Kriegsende an | newsmedia.report",
+      "url": "https://www.newsmedia.report/3493377_selenskyj-bietet-ruecktritt-fuer-kriegsende-an"
+    },
+    {
       "article_id": 3491827,
       "author": "newsmedia.report Editorial Team",
       "category": "",
@@ -978,17 +989,6 @@
       "published": "2026-11-13T06:14:00+00:00",
       "title": "Ukraine: Soldaten belasten Nationalgarde mit Gewaltvorwürfen | newsmedia.report",
       "url": "https://www.newsmedia.report/3447573_ukraine-soldaten-belasten-nationalgarde-mit-gewaltvorwuerfen"
-    },
-    {
-      "article_id": 3446446,
-      "author": "Sinisa Brkic (sb)",
-      "category": "",
-      "description": "He negotiates with Vladimir Putin, helps shape the future of Gaza, and controls an investment firm backed by billions of dollars in foreign capital. Jared Kushner has become one of the most influential figures in American foreign policy without occupying a conventional senior government office. His position between presidential power, private investment, and international diplomacy has triggered congressional investigations and a federal lawsuit, raising fundamental questions about financial transparency, political accountability, and the boundaries of public authority.",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/jared-kushner-empire-of-influence-and-shadow-power-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-11-12T09:50:00+00:00",
-      "title": "Jared Kushner: Empire of Influence and Shadow Power | newsmedia.report",
-      "url": "https://www.newsmedia.report/3446446_jared-kushner-empire-of-influence-and-shadow-power"
     }
   ],
   "version": 1
