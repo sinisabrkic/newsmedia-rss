@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "article_id": 3494964,
+      "author": "Sinisa Brkic (sb)",
+      "category": "International",
+      "description": "Die ukrainische Staatsführung ehrt einen ehemaligen Kollaborateur des nationalsozialistischen Deutschlands mit einer Staatszeremonie auf dem Nationalen Militärgedenkfriedhof. Israel und Polen reagieren mit deutlicher Kritik, während die deutsche Bundesregierung trotz wiederholter Nachfragen eine ausdrückliche Bewertung der Ehrung vermeidet. Der diplomatische Schlagabtausch zwischen Deutschland und Russland beim G20-Gipfel in Miami rückt nun eine grundlegende Frage europäischer Erinnerungspolitik in den Mittelpunkt.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/ukraine-staatliche-ehrung-eines-ns-kollaborateurs-newsmedia-high.png",
+      "language": "de-AT",
+      "published": "2026-12-17T12:45:00+00:00",
+      "title": "Ukraine: Staatliche Ehrung eines NS-Kollaborateurs | newsmedia.report",
+      "url": "https://www.newsmedia.report/3494964_ukraine-staatliche-ehrung-eines-ns-kollaborateurs"
+    },
+    {
       "article_id": 3494549,
       "author": "Sinisa Brkic (sb)",
       "category": "Justiz & Recht",
@@ -978,17 +989,6 @@
       "published": "2026-11-13T07:50:00+00:00",
       "title": "China's Unannounced Military Drills Raise Taiwan Stakes | newsmedia.report",
       "url": "https://www.newsmedia.report/3447633_china-s-unannounced-military-drills-raise-taiwan-stakes"
-    },
-    {
-      "article_id": 3447602,
-      "author": "Sinisa Brkic (sb)",
-      "category": "Justiz & Recht",
-      "description": "Drei Jahre nach dem Tod des früheren Justizsektionschefs Christian Pilnacek ist die politische Aufarbeitung längst nicht abgeschlossen. Recherchen von ZackZack, eine umfangreiche Auswertung seines Laptops durch die Wirtschafts- und Korruptionsstaatsanwaltschaft sowie die Befragungen im parlamentarischen Untersuchungsausschuss haben Fragen über politische Verbindungen, den Umgang mit Beweismitteln und behördliche Entscheidungen aufgeworfen. Während die Justiz keine Hinweise auf ein Fremdverschulden am Tod Pilnaceks sieht, geht es inzwischen um eine grundsätzliche Frage: Wie transparent, unabhängig und nachvollziehbar funktionieren staatliche Ermittlungen in Österreich?",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/der-fall-pilnacek-die-glaubw-rdigkeit-staatlicher-ermittlungen-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-11-13T06:55:00+00:00",
-      "title": "Der Fall Pilnacek: Die Glaubwürdigkeit staatlicher Ermittlungen | newsmedia.report",
-      "url": "https://www.newsmedia.report/3447602_der-fall-pilnacek-die-glaubwuerdigkeit-staatlicher-ermittlungen"
     }
   ],
   "version": 1
