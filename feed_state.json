@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "article_id": 3494549,
+      "author": "Sinisa Brkic (sb)",
+      "category": "Justiz & Recht",
+      "description": "Seit Jahrzehnten diskutiert Österreich über die politische Unabhängigkeit seiner Staatsanwaltschaften. Was 2021 als grundlegende Reform des Rechtsstaates angekündigt wurde, ist im Dezember 2026 vorerst gescheitert. Hinter den politischen Auseinandersetzungen steht eine verfassungsrechtliche Grundsatzfrage: Wie lässt sich eine unabhängige Strafverfolgung gewährleisten, ohne auf demokratische Kontrolle und institutionelle Verantwortlichkeit zu verzichten?",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/sterreich-wer-kontrolliert-die-strafverfolgung-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-12-17T06:32:00+00:00",
+      "title": "Österreich: Wer kontrolliert die Strafverfolgung? | newsmedia.report",
+      "url": "https://www.newsmedia.report/3494549_oesterreich-wer-kontrolliert-die-strafverfolgung"
+    },
+    {
       "article_id": 3493377,
       "author": "Sinisa Brkic (sb)",
       "category": "Geopolitik",
@@ -978,17 +989,6 @@
       "published": "2026-11-13T06:55:00+00:00",
       "title": "Der Fall Pilnacek: Die Glaubwürdigkeit staatlicher Ermittlungen | newsmedia.report",
       "url": "https://www.newsmedia.report/3447602_der-fall-pilnacek-die-glaubwuerdigkeit-staatlicher-ermittlungen"
-    },
-    {
-      "article_id": 3447573,
-      "author": "Sinisa Brkic (sb)",
-      "category": "Justiz & Recht",
-      "description": "Mehrere ukrainische Soldaten haben gegenüber der Militär-Ombudsstelle von körperlicher Gewalt in einer Einrichtung der Nationalgarde nahe Kiew berichtet. Die Kontrollbehörde stellte nach Befragungen Hinweise auf mögliche Übergriffe fest und übermittelte die schriftlichen Aussagen an die Strafverfolgungsbehörden. Bereits zuvor hatten schwere Foltervorwürfe gewaltsame Proteste ausgelöst. Nun stellt sich die Frage, was den Soldaten tatsächlich widerfahren ist und welche Verantwortung die militärische Führung trägt.",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/ukraine-soldaten-belasten-nationalgarde-mit-gewaltvorw-rfen-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-11-13T06:14:00+00:00",
-      "title": "Ukraine: Soldaten belasten Nationalgarde mit Gewaltvorwürfen | newsmedia.report",
-      "url": "https://www.newsmedia.report/3447573_ukraine-soldaten-belasten-nationalgarde-mit-gewaltvorwuerfen"
     }
   ],
   "version": 1
