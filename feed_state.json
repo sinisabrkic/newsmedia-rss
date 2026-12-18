@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "article_id": 3495955,
+      "author": "Sinisa Brkic (sb)",
+      "category": "International",
+      "description": "Donald Trump erleidet im Fall Jeffrey Epstein eine der deutlichsten politischen Niederlagen seiner zweiten Amtszeit. Mit überwältigenden Mehrheiten haben Republikaner und Demokraten das Veto des US-Präsidenten gegen das neue Transparenzgesetz überstimmt. Während bereits erste Klagen gegen das amerikanische Justizministerium eingereicht wurden, bereitet sich die Trump-Regierung auf eine mögliche gerichtliche Auseinandersetzung vor.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/epstein-akten-kongress-bricht-trumps-widerstand-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-12-18T08:11:00+00:00",
+      "title": "Epstein-Akten: Kongress bricht Trumps Widerstand | newsmedia.report",
+      "url": "https://www.newsmedia.report/3495955_epstein-akten-kongress-bricht-trumps-widerstand"
+    },
+    {
       "article_id": 3495885,
       "author": "Sinisa Brkic (sb)",
       "category": "",
@@ -978,17 +989,6 @@
       "published": "2026-11-14T10:17:00+00:00",
       "title": "Trump, Xi und Putin: Gipfel der Weltmächte | newsmedia.report",
       "url": "https://www.newsmedia.report/3448808_trump-xi-und-putin-gipfel-der-weltmaechte"
-    },
-    {
-      "article_id": 3448711,
-      "author": "Sinisa Brkic (sb)",
-      "category": "Technologie & KI",
-      "description": "Was vor mehr als 70 Jahren als wissenschaftliche Vision begann, entwickelt sich zu einer der mächtigsten Industrien der Welt. Künstliche Intelligenz verändert bereits, wie Menschen arbeiten, lernen, kommunizieren und Entscheidungen treffen. Während Technologiekonzerne nahezu eine Billion Dollar jährlich in den Ausbau der KI-Infrastruktur investieren könnten, entsteht ein Wettbewerb um wirtschaftliche Macht und die Kontrolle künftiger Wertschöpfung. Doch wer erhält diese Milliarden, welche Interessen stehen dahinter und welches Ziel verfolgen die Unternehmen, die heute die Grundlagen einer neuen technologischen Ära schaffen?",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/die-1-000-milliarden-dollar-branche-wer-zieht-die-f-den-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-11-14T07:35:00+00:00",
-      "title": "Die 1.000-Milliarden-Dollar-Branche: Wer zieht die Fäden? | newsmedia.report",
-      "url": "https://www.newsmedia.report/3448711_die-1-000-milliarden-dollar-branche-wer-zieht-die-faeden"
     }
   ],
   "version": 1
