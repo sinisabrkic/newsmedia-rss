@@ -1,6 +1,28 @@
 {
   "articles": [
     {
+      "article_id": 3495885,
+      "author": "Sinisa Brkic (sb)",
+      "category": "",
+      "description": "The escalating attacks on commercial oil tankers across the Middle East are exposing one of Europe's greatest strategic vulnerabilities: its dependence on international energy supplies. With maritime hostilities spreading beyond the Strait of Hormuz, the continent faces renewed threats to fuel availability, industrial production, economic stability and the security of essential services.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/oil-tankers-under-attack-europe-s-energy-security-at-risk-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-12-18T04:55:00+00:00",
+      "title": "Oil Tankers Under Attack: Europe’s Energy Security at Risk | newsmedia.report",
+      "url": "https://www.newsmedia.report/3495885_oil-tankers-under-attack-europe-s-energy-security-at-risk"
+    },
+    {
+      "article_id": 3495846,
+      "author": "Sinisa Brkic (sb)",
+      "category": "Geopolitik",
+      "description": "Serbien zählt zu den bedeutenden europäischen Rüstungspartnern Israels. Nur acht Tage nachdem ein Vertreter der künftigen Regierungsmehrheit angekündigt hatte, die Waffenproduktion für Israel und entsprechende Exporte einzustellen, wurde eine strategisch bedeutende serbische Rüstungsfabrik durch mehrere Explosionen nahezu vollständig zerstört. Während die Ermittlungen zur Ursache andauern, offenbart die Katastrophe die geopolitische Bedeutung der serbischen Rüstungsindustrie.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/serbien-explosion-in-waffenfabrik-nach-angek-ndigtem-israel-lieferstopp-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-12-18T03:44:00+00:00",
+      "title": "Serbien: Explosion in Waffenfabrik nach angekündigtem Israel-Lieferstopp | newsmedia.report",
+      "url": "https://www.newsmedia.report/3495846_serbien-explosion-in-waffenfabrik-nach-angekuendigtem-israel-lieferstopp"
+    },
+    {
       "article_id": 3494964,
       "author": "Sinisa Brkic (sb)",
       "category": "International",
@@ -967,28 +989,6 @@
       "published": "2026-11-14T07:35:00+00:00",
       "title": "Die 1.000-Milliarden-Dollar-Branche: Wer zieht die Fäden? | newsmedia.report",
       "url": "https://www.newsmedia.report/3448711_die-1-000-milliarden-dollar-branche-wer-zieht-die-faeden"
-    },
-    {
-      "article_id": 3447804,
-      "author": "Sinisa Brkic (sb)",
-      "category": "Deutschland",
-      "description": "Deutschland plant für 2027 eine der höchsten Neuverschuldungen seiner Geschichte. Der Haushaltsausschuss des Bundestages hat Ausgaben von knapp 561 Milliarden Euro gebilligt. Einschließlich zusätzlicher Kreditaufnahmen außerhalb des Kernhaushalts sollen rund 210 Milliarden Euro neue Schulden entstehen. Gleichzeitig wächst die Zinsbelastung des Bundes erheblich, während die öffentlichen Schulden Deutschlands bereits bei mehr als 2,75 Billionen Euro liegen.",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/deutschland-210-milliarden-euro-neue-schulden-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-11-13T10:30:00+00:00",
-      "title": "Deutschland: 210 Milliarden Euro neue Schulden | newsmedia.report",
-      "url": "https://www.newsmedia.report/3447804_deutschland-210-milliarden-euro-neue-schulden"
-    },
-    {
-      "article_id": 3447633,
-      "author": "Sinisa Brkic (sb)",
-      "category": "",
-      "description": "Newly disclosed details of extensive Chinese military exercises in the Western Pacific are drawing attention to the scale and coordination of Beijing's regional operations. Taiwanese security officials say the activities involved more than 100 naval and coast guard vessels at their peak, with multiple military commands participating in coordinated maneuvers. China has characterized its aircraft carrier training as routine, while the reported scope of the broader exercises raises questions about evolving military capabilities and regional security.",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/china-s-unannounced-military-drills-raise-taiwan-stakes-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-11-13T07:50:00+00:00",
-      "title": "China's Unannounced Military Drills Raise Taiwan Stakes | newsmedia.report",
-      "url": "https://www.newsmedia.report/3447633_china-s-unannounced-military-drills-raise-taiwan-stakes"
     }
   ],
   "version": 1
