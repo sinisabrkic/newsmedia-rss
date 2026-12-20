@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "article_id": 3498138,
+      "author": "Sinisa Brkic (sb)",
+      "category": "Politik",
+      "description": "Wie viel Geld war notwendig, um aus einem zunächst politisch unbedeutenden Mann einen Diktator zu machen, dem Millionen Menschen folgten? Historische Untersuchungen zur Finanzierung der NSDAP offenbaren finanzielle Dimensionen, die nach heutigen Maßstäben bis in den Milliardenbereich reichen. Hinter Hitlers Aufstieg standen vermögende Förderer, wirtschaftliche Interessen, ein umfangreicher Propagandaapparat und das folgenschwere Versagen demokratischer Institutionen.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/hitler-was-kostete-die-erschaffung-eines-diktators-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-12-20T08:33:00+00:00",
+      "title": "Hitler: Was kostete die Erschaffung eines Diktators? | newsmedia.report",
+      "url": "https://www.newsmedia.report/3498138_hitler-was-kostete-die-erschaffung-eines-diktators"
+    },
+    {
       "article_id": 3497139,
       "author": "Sinisa Brkic (sb)",
       "category": "Deutschland",
@@ -978,17 +989,6 @@
       "published": "2026-11-15T07:50:00+00:00",
       "title": "Netflix, Prime Video und Co. läuten ihr Ende ein | newsmedia.report",
       "url": "https://www.newsmedia.report/3449616_netflix-prime-video-und-co-laeuten-ihr-ende-ein"
-    },
-    {
-      "article_id": 3448808,
-      "author": "Sinisa Brkic (sb)",
-      "category": "Geopolitik",
-      "description": "US-Präsident Donald Trump, Chinas Staatschef Xi Jinping und Russlands Präsident Wladimir Putin sollen am 19. November 2026 zu einem gemeinsamen Treffen in China zusammenkommen. Das Weiße Haus bestätigte die Planungen für die Gespräche am Rande des APEC-Gipfels in Shenzhen. Im Mittelpunkt stehen die nukleare Rüstungskontrolle und der Krieg gegen den Iran. Das angekündigte Dreierformat betrifft zentrale Fragen der internationalen Sicherheit, deren weitere Entwicklung auch für Europa von Bedeutung ist.",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/trump-xi-und-putin-gipfel-der-weltm-chte-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-11-14T10:17:00+00:00",
-      "title": "Trump, Xi und Putin: Gipfel der Weltmächte | newsmedia.report",
-      "url": "https://www.newsmedia.report/3448808_trump-xi-und-putin-gipfel-der-weltmaechte"
     }
   ],
   "version": 1
