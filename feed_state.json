@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "article_id": 3505032,
+      "author": "Sinisa Brkic (sb)",
+      "category": "Geopolitik",
+      "description": "Militärische Aufrüstung, geopolitische Machtverschiebungen, gefährdete Energieversorgung und zunehmend belastete Staatshaushalte prägen den Übergang in das Jahr 2027. Während Europa seine Verteidigungsfähigkeit ausbauen will, China seine Streitkräfte modernisiert und Japan einen historischen Verteidigungshaushalt vorbereitet, geraten internationale Sicherheitsstrukturen unter wachsenden Druck. Die gefährlichste Entwicklung könnte jedoch weniger in einem einzelnen Konflikt liegen als in der gleichzeitigen Eskalation mehrerer Krisen.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/2027-ein-jahr-das-die-welt-f-rchtet-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-12-26T10:00:00+00:00",
+      "title": "2027: Ein Jahr, das die Welt fürchtet? | newsmedia.report",
+      "url": "https://www.newsmedia.report/3505032_2027-ein-jahr-das-die-welt-fuerchtet"
+    },
+    {
       "article_id": 3498138,
       "author": "Sinisa Brkic (sb)",
       "category": "Politik",
@@ -978,17 +989,6 @@
       "published": "2026-11-15T11:44:00+00:00",
       "title": "Deutschland und Österreich: Ratingabstufung nur eine Frage der Zeit? | newsmedia.report",
       "url": "https://www.newsmedia.report/3449820_deutschland-und-oesterreich-ratingabstufung-nur-eine-frage-der-zeit"
-    },
-    {
-      "article_id": 3449616,
-      "author": "Sinisa Brkic (sb)",
-      "category": "Medien",
-      "description": "Sie wollten das klassische Fernsehen revolutionieren, Werbung verdrängen und Unterhaltung einfacher, günstiger und komfortabler machen. Doch ausgerechnet Netflix, Amazon Prime Video, Disney+ und andere Streaminganbieter beginnen, ihr eigenes Erfolgsversprechen zu demontieren. Steigende Preise, zusätzliche Werbeunterbrechungen und ein zunehmend zersplittertes Angebot lassen die einstigen Vorteile der Streamingrevolution verblassen. Was als Befreiung vom traditionellen Fernsehen begann, entwickelt sich immer stärker zu einer Neuauflage jener Geschäftsmodelle, die ursprünglich überwunden werden sollten.",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/netflix-prime-video-und-co-l-uten-ihr-ende-ein-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-11-15T07:50:00+00:00",
-      "title": "Netflix, Prime Video und Co. läuten ihr Ende ein | newsmedia.report",
-      "url": "https://www.newsmedia.report/3449616_netflix-prime-video-und-co-laeuten-ihr-ende-ein"
     }
   ],
   "version": 1
