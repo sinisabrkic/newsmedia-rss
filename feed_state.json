@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "article_id": 3505624,
+      "author": "Sinisa Brkic (sb)",
+      "category": "Kultur",
+      "description": "Der Niedergang großer Zivilisationen beginnt selten mit ihrem sichtbaren Zusammenbruch. Lange bevor politische Ordnungen zerfallen, wirtschaftliche Systeme erschüttert werden oder gesellschaftliche Konflikte eskalieren, können sich Veränderungen bereits in der Kultur manifestieren. Von der griechischen Antike über das Römische Reich bis zum Ende europäischer Monarchien und politischer Systeme stellt sich eine außergewöhnliche Frage: Verrät uns die Kunst, wohin sich eine Gesellschaft entwickelt, bevor diese selbst ihre Entwicklung begreift?",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/kunst-als-vorbote-des-niedergangs-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-12-26T14:05:00+00:00",
+      "title": "Kunst als Vorbote des Niedergangs? | newsmedia.report",
+      "url": "https://www.newsmedia.report/3505624_kunst-als-vorbote-des-niedergangs"
+    },
+    {
       "article_id": 3505032,
       "author": "Sinisa Brkic (sb)",
       "category": "Geopolitik",
@@ -978,17 +989,6 @@
       "published": "2026-11-15T16:16:00+00:00",
       "title": "Who Will Be America’s Next President in 2028? | newsmedia.report",
       "url": "https://www.newsmedia.report/3450055_who-will-be-america-s-next-president-in-2028"
-    },
-    {
-      "article_id": 3449820,
-      "author": "Sinisa Brkic (sb)",
-      "category": "Finanzen",
-      "description": "Deutschland verteidigt seine höchste Kreditwürdigkeitsnote, während Österreich seine letzte AAA-Bewertung bereits verloren hat. Steigende Staatsschulden, anhaltende Budgetdefizite und ein schwaches Wirtschaftswachstum erhöhen den Druck auf beide Länder. Weitere Ratingabstufungen könnten langfristig Milliarden an zusätzlichen Zinskosten verursachen. Die Folgen würden möglicherweise weit über die Staatshaushalte hinausreichen und auch Unternehmen, Immobilienkäufer und private Haushalte treffen.",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/deutschland-und-sterreich-ratingabstufung-nur-eine-frage-der-zeit-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-11-15T11:44:00+00:00",
-      "title": "Deutschland und Österreich: Ratingabstufung nur eine Frage der Zeit? | newsmedia.report",
-      "url": "https://www.newsmedia.report/3449820_deutschland-und-oesterreich-ratingabstufung-nur-eine-frage-der-zeit"
     }
   ],
   "version": 1
