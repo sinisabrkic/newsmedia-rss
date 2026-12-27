@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "article_id": 3506521,
+      "author": "Sinisa Brkic (sb)",
+      "category": "Technologie & KI",
+      "description": "Nach Recherchen des chinesischen Wirtschaftsmagazins Caixin, die Reuters am 27. Dezember 2026 aufgriff, sollen KI-gestützte Cyberangriffe Abrechnungskonten im Umfeld von mehr als 50 chinesischen Zahlungsdienstleistern betroffen haben. Mindestens ein Unternehmen soll mehrere Millionen Yuan verloren haben. Eine unabhängige behördliche Bestätigung liegt bislang nicht vor. Der Vorfall wirft grundlegende Fragen zur Sicherheit digitaler Finanzsysteme auf.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/ki-gest-tzte-cyberangriffe-auf-den-zahlungsverkehr-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-12-27T09:50:00+00:00",
+      "title": "KI-gestützte Cyberangriffe auf den Zahlungsverkehr | newsmedia.report",
+      "url": "https://www.newsmedia.report/3506521_ki-gestuetzte-cyberangriffe-auf-den-zahlungsverkehr"
+    },
+    {
       "article_id": 3506333,
       "author": "Sinisa Brkic (sb)",
       "category": "Geopolitics",
@@ -978,17 +989,6 @@
       "published": "2026-11-15T21:20:00+00:00",
       "title": "Эстония объявила о закрытии границы с Россией | newsmedia.report",
       "url": "https://www.newsmedia.report/3450431_estoniya-obyavila-o-zakrytii-granicy-s-rossiey"
-    },
-    {
-      "article_id": 3450390,
-      "author": "Sinisa Brkic (sb)",
-      "category": "Sicherheit",
-      "description": "Was als harmlose Onlinebekanntschaft beginnt, kann sich zu einem System aus psychischer Abhängigkeit, Erpressung und schwerer Gewalt entwickeln. Hinter dem Namen „The Com“ verbirgt sich ein internationales Geflecht digitaler Gruppen, das zunehmend die Aufmerksamkeit europäischer Ermittlungsbehörden auf sich zieht. Auch in Österreich, Deutschland und der Schweiz sind konkrete Fälle bekannt.",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/the-com-netzwerk-die-gezielte-manipulation-von-kindern-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-11-15T20:12:00+00:00",
-      "title": "The Com Netzwerk: Die gezielte Manipulation von Kindern | newsmedia.report",
-      "url": "https://www.newsmedia.report/3450390_the-com-netzwerk-die-gezielte-manipulation-von-kindern"
     }
   ],
   "version": 1
