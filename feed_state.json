@@ -1,6 +1,39 @@
 {
   "articles": [
     {
+      "article_id": 3508248,
+      "author": "Sinisa Brkic (sb)",
+      "category": "Geopolitics | International Security | Europe",
+      "description": "Recent military incidents involving Russian missiles and drones in Finnish and Polish airspace have raised concerns about a potential direct confrontation between Russia and NATO. Although a deliberate attack against either country has not been established, the developments highlight the risk of the conflict in Ukraine extending beyond its borders and triggering wider military and political consequences.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/russia-and-nato-military-incidents-raise-escalation-risks-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-12-28T15:41:00+00:00",
+      "title": "Russia and NATO: Military Incidents Raise Escalation Risks | newsmedia.report",
+      "url": "https://www.newsmedia.report/3508248_russia-and-nato-military-incidents-raise-escalation-risks"
+    },
+    {
+      "article_id": 3507977,
+      "author": "Sinisa Brkic (sb)",
+      "category": "International | Geopolitik | Sicherheit",
+      "description": "Kuba hat den von US-Präsident Donald Trump bekannt gegebenen Militärangriff auf Einrichtungen im Hafen von Havanna bestätigt. Die kubanische Regierung verurteilt die Operation als Verletzung ihrer staatlichen Souveränität und des Völkerrechts. Über das vollständige Ausmaß der Schäden und die Rechtfertigung des Angriffs bestehen weiterhin unterschiedliche Angaben.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/kuba-best-tigt-us-milit-rangriff-auf-havanna-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-12-28T12:47:00+00:00",
+      "title": "Kuba bestätigt US-Militärangriff auf Havanna | newsmedia.report",
+      "url": "https://www.newsmedia.report/3507977_kuba-bestaetigt-us-militaerangriff-auf-havanna"
+    },
+    {
+      "article_id": 3507888,
+      "author": "Sinisa Brkic (sb)",
+      "category": "Österreich | Politik | Justiz & Recht",
+      "description": "Bundeskanzler Christian Stocker fordert, Österreich auf einen möglichen Krieg zwischen Russland und der Europäischen Union vorzubereiten. Auf die Frage nach den Entscheidungsverfahren bei einem Unterstützungsersuchen eines angegriffenen EU-Mitgliedstaates verweist er unter anderem auf WhatsApp-Kontakte zwischen europäischen Regierungschefs. Doch welche verfassungsrechtliche Entscheidungskette liegt zwischen einem solchen Gespräch und einer tatsächlichen militärischen Beteiligung Österreichs?",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/kriegsfall-wer-entscheidet-f-r-sterreich-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-12-28T11:21:00+00:00",
+      "title": "Kriegsfall: Wer entscheidet für Österreich? | newsmedia.report",
+      "url": "https://www.newsmedia.report/3507888_kriegsfall-wer-entscheidet-fuer-oesterreich"
+    },
+    {
       "article_id": 3506521,
       "author": "Sinisa Brkic (sb)",
       "category": "Technologie & KI",
@@ -956,39 +989,6 @@
       "published": "2026-11-16T08:55:00+00:00",
       "title": "Blockiert Deutschland den Ukraine-Frieden? | newsmedia.report",
       "url": "https://www.newsmedia.report/3450814_blockiert-deutschland-den-ukraine-frieden"
-    },
-    {
-      "article_id": 3450748,
-      "author": "Sinisa Brkic (sb)",
-      "category": "",
-      "description": "Nearly five years after the start of the full-scale war in Ukraine, renewed diplomatic negotiations have brought Russia's conditions for ending the conflict into sharper focus. Moscow is seeking territorial recognition, Ukrainian neutrality and restrictions on military cooperation with NATO, while also advancing broader proposals concerning European security. The latest discussions reveal substantial differences between Russia, Ukraine and Western governments over the conditions required for a durable settlement, with no comprehensive agreement yet in sight.",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/russia-s-terms-for-peace-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-11-16T07:58:00+00:00",
-      "title": "Russia’s Terms for Peace | newsmedia.report",
-      "url": "https://www.newsmedia.report/3450748_russia-s-terms-for-peace"
-    },
-    {
-      "article_id": 3450462,
-      "author": "Sinisa Brkic (sb)",
-      "category": "International",
-      "description": "Knapp 30 Prozent der namentlich identifizierten Todesopfer im Gazastreifen sind Kinder. Nach den von den Vereinten Nationen veröffentlichten Zahlen wurden seit Oktober 2023 insgesamt 21.976 getötete Kinder namentlich erfasst. Zehntausende weitere wurden verletzt, viele verloren ihre Eltern. Auch mehr als ein Jahr nach dem vereinbarten Waffenstillstand bleibt das Leben der jüngsten Bewohner Gazas von Gewalt, Vertreibung und existenzieller Unsicherheit geprägt.",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/gaza-fast-jeder-dritte-tote-ein-kind-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-11-15T21:40:00+00:00",
-      "title": "Gaza: Fast jeder dritte Tote ein Kind | newsmedia.report",
-      "url": "https://www.newsmedia.report/3450462_gaza-fast-jeder-dritte-tote-ein-kind"
-    },
-    {
-      "article_id": 3450431,
-      "author": "newsmedia.report Editorial Team",
-      "category": "",
-      "description": "Эстония намерена с 1 декабря 2026 года закрыть три оставшихся пограничных перехода с Россией. Правительство объясняет планируемые ограничения соображениями безопасности после инцидента на территории эстонского производителя беспилотных летательных аппаратов. В рамках расследования задержаны восемь человек. Эстонские власти заявляют о причастности российской военной разведки, однако эти утверждения пока не получили независимого подтверждения.",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/estland_schlie-t_grenze_zu_russland-high.png",
-      "language": "de-AT",
-      "published": "2026-11-15T21:20:00+00:00",
-      "title": "Эстония объявила о закрытии границы с Россией | newsmedia.report",
-      "url": "https://www.newsmedia.report/3450431_estoniya-obyavila-o-zakrytii-granicy-s-rossiey"
     }
   ],
   "version": 1
