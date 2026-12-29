@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "article_id": 3509139,
+      "author": "Sinisa Brkic (sb)",
+      "category": "Österreich | Justiz & Recht",
+      "description": "Wie viele politische Mandatsträger kommen in Österreich auf einen Berufsrichter oder einen Staatsanwalt? Ein umfassender Zahlenvergleich untersucht die personelle und finanzielle Entwicklung von Politik und Justiz innerhalb der vergangenen zehn Jahre und wirft grundlegende Fragen über die institutionellen Prioritäten der Republik auf.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/sterreich-41-585-politiker-und-nur-2-697-berufsrichter-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-12-29T09:11:00+00:00",
+      "title": "Österreich: Wie viele Politiker kommen auf einen Richter? | newsmedia.report",
+      "url": "https://www.newsmedia.report/3509139_oesterreich-wie-viele-politiker-kommen-auf-einen-richter"
+    },
+    {
       "article_id": 3508248,
       "author": "Sinisa Brkic (sb)",
       "category": "Geopolitics | International Security | Europe",
@@ -978,17 +989,6 @@
       "published": "2026-11-16T12:03:00+00:00",
       "title": "Palantir, Peter Thiel und der Antichrist | newsmedia.report",
       "url": "https://www.newsmedia.report/3451030_palantir-peter-thiel-und-der-antichrist"
-    },
-    {
-      "article_id": 3450814,
-      "author": "Sinisa Brkic (sb)",
-      "category": "Geopolitik",
-      "description": "Deutschland erklärt, einen dauerhaften Frieden in der Ukraine anzustreben, und investiert gleichzeitig Milliarden in eine langfristige militärische Aufrüstung. Die Staatsverschuldung steigt, die Rüstungsindustrie verzeichnet Rekordaufträge und die finanziellen Verpflichtungen reichen weit über den gegenwärtigen Konflikt hinaus. Dabei könnte ein tragfähiger Frieden erhebliche wirtschaftliche Chancen eröffnen, während ein direkter Krieg zwischen Russland und NATO-Staaten Europas Wohlstand massiv gefährden würde. Welche wirtschaftlichen Interessen bestimmen Deutschlands Kurs und wie würde Berlin auf eine tatsächliche Entspannung reagieren?",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/blockiert-deutschland-den-ukraine-frieden-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-11-16T08:55:00+00:00",
-      "title": "Blockiert Deutschland den Ukraine-Frieden? | newsmedia.report",
-      "url": "https://www.newsmedia.report/3450814_blockiert-deutschland-den-ukraine-frieden"
     }
   ],
   "version": 1
