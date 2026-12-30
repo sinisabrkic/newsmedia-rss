@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "article_id": 3510554,
+      "author": "Sinisa Brkic (sb)",
+      "category": "",
+      "description": "India is stepping up efforts to protect its financial system against increasingly sophisticated cyber threats. The Reserve Bank of India has reportedly instructed banks to conduct extensive cybersecurity simulations to assess their ability to protect customer funds, sensitive information and critical payment infrastructure. The initiative comes as officially reported cybersecurity incidents and associated financial losses have risen sharply across India's financial sector.",
+      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/india-prepares-banks-for-ai-powered-cyberattacks-newsmedia-redaktion-high.png",
+      "language": "de-AT",
+      "published": "2026-12-30T10:01:00+00:00",
+      "title": "India Prepares Banks for AI-Powered Cyberattacks | newsmedia.report",
+      "url": "https://www.newsmedia.report/3510554_india-prepares-banks-for-ai-powered-cyberattacks"
+    },
+    {
       "article_id": 3509139,
       "author": "Sinisa Brkic (sb)",
       "category": "Österreich | Justiz & Recht",
@@ -978,17 +989,6 @@
       "published": "2026-11-17T06:47:00+00:00",
       "title": "Österreichs schleichender Wohlstandsverlust | newsmedia.report",
       "url": "https://www.newsmedia.report/3452435_oesterreichs-schleichender-wohlstandsverlust"
-    },
-    {
-      "article_id": 3451030,
-      "author": "Sinisa Brkic (sb)",
-      "category": "Technologie & KI",
-      "description": "Er wurde in Frankfurt geboren, wuchs zeitweise im südafrikanischen Apartheidsystem auf und wurde im Silicon Valley zu einem der einflussreichsten Technologieinvestoren der Welt. Heute reichen Peter Thiels politische Beziehungen bis in die amerikanische Staatsspitze, während sein Unternehmen Palantir Technologien für Geheimdienste, Streitkräfte und die ukrainische Kriegsführung liefert. Gleichzeitig warnt Thiel vor dem Antichristen, einer kommenden Weltregierung und dem Ende der menschlichen Freiheit. Seine Geschichte wirft eine grundsätzliche Frage auf: Welche Welt will dieser Mann gestalten, und wer soll darin tatsächlich die Macht besitzen?",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/palantir-peter-thiel-und-der-antichrist-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-11-16T12:03:00+00:00",
-      "title": "Palantir, Peter Thiel und der Antichrist | newsmedia.report",
-      "url": "https://www.newsmedia.report/3451030_palantir-peter-thiel-und-der-antichrist"
     }
   ],
   "version": 1
