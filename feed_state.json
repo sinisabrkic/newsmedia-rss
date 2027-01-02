@@ -912,28 +912,6 @@
       "published": "2026-11-19T09:01:00+00:00",
       "title": "Organentnahme: Ist der Mensch wirklich tot? | newsmedia.report",
       "url": "https://www.newsmedia.report/3455909_organentnahme-ist-der-mensch-wirklich-tot"
-    },
-    {
-      "article_id": 3455876,
-      "author": "Sinisa Brkic (sb)",
-      "category": "Europa",
-      "description": "650 Milliarden Euro standen zeitweise für Europas gewaltiges Wiederaufbauprogramm nach der Corona-Pandemie. Doch während sich die Europäische Union auf den Abschluss des milliardenschweren Fonds vorbereitet, legen mehrere Prüfberichte erhebliche Schwächen bei der Kontrolle und Transparenz offen. Tatsächliche Projektkosten werden auf europäischer Ebene nicht systematisch ausgewertet, die veröffentlichten Empfängerlisten bleiben unvollständig und selbst bei der Betrugsbekämpfung bestehen strukturelle Lücken. Es geht um eine grundlegende Frage staatlicher Verantwortung: Wie viel Rechenschaft schuldet die EU ihren Bürgern, wenn sie Hunderte Milliarden Euro verwaltet?",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/eu-650-milliarden-euro-und-die-fehlenden-belege-newsmedia-redaktion-high-q1rjd0.png",
-      "language": "de-AT",
-      "published": "2026-11-19T07:35:00+00:00",
-      "title": "EU: 650 Milliarden Euro und die fehlenden Belege | newsmedia.report",
-      "url": "https://www.newsmedia.report/3455876_eu-650-milliarden-euro-und-die-fehlenden-belege"
-    },
-    {
-      "article_id": 3455757,
-      "author": "Sinisa Brkic (sb)",
-      "category": "",
-      "description": "Cybersecurity authorities across the United States, Europe, and Asia have issued urgent warnings over a newly disclosed vulnerability in Java, a technology embedded in essential computer systems worldwide. Known as Java4Shell, the flaw could allow attackers to execute malicious code, access sensitive information, or take control of vulnerable servers without authentication. Security patches are available, but the widespread use of Java in government, financial services, and enterprise infrastructure has raised concerns about how quickly organizations can protect their systems.",
-      "image": "https://primary.jwwb.nl/public/g/c/j/temp-nepmtuoorrbbxmaomaoc/java4shell-global-security-alert-newsmedia-redaktion-high.png",
-      "language": "de-AT",
-      "published": "2026-11-19T04:35:00+00:00",
-      "title": "Java4Shell: Global Security Alert | newsmedia.report",
-      "url": "https://www.newsmedia.report/3455757_java4shell-global-security-alert"
     }
   ],
   "version": 1
